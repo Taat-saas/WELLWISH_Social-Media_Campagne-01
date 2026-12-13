@@ -4,13 +4,14 @@
 // à l'instant t, image par image. Aucun composant ne dépend d'une bibliothèque externe.
 
 export const PILIERS = {
-  1: { n: '01', nom: 'Performance opérationnelle', a: '#2F6BFF', soft: '#E8EFFF', deep: '#1B47C9', ink: '#fff' },
+  1: { n: '01', nom: 'Performance opérationnelle', a: '#315CFF', b: '#7C3AED', soft: '#F2EEFF', deep: '#5B21B6', ink: '#fff' },
   2: { n: '02', nom: 'Sites internet & conversion', a: '#FF6B1A', soft: '#FFF0E6', deep: '#C2470A', ink: '#fff' },
   3: { n: '03', nom: 'Référencement & visibilité', a: '#12B76A', soft: '#E6F8EF', deep: '#0B7A47', ink: '#fff' },
   4: { n: '04', nom: 'Marketing digital & contenu', a: '#8B3DFF', soft: '#F1E9FF', deep: '#5E1FC7', ink: '#fff' },
-  5: { n: '05', nom: 'E-commerce & marques', a: '#FFC300', soft: '#FFF7D6', deep: '#8A6A00', ink: '#071A2B' },
+  5: { n: '05', nom: 'E-commerce & marques', a: '#FFC300', soft: '#FFF7D6', deep: '#8A6A00', ink: '#12152B' },
 };
-export const NAVY = '#071A2B', RED = '#F04438', GREEN = '#12B76A', BG = '#FCFAF8';
+export const G = P => P.b ? `linear-gradient(120deg,${P.a} 0%,${P.b} 100%)` : P.a;
+export const NAVY = '#12152B', RED = '#F04438', GREEN = '#12B76A', BG = '#FCFAF8';
 
 // animation helper : a('pop', 1.2, .5) → "pop .5s cubic-bezier(...) 1.2s both"
 const EASE = { pop: 'cubic-bezier(.34,1.56,.64,1)', in: 'cubic-bezier(.16,1,.3,1)', lin: 'linear' };
@@ -23,14 +24,14 @@ export const scene = (t0, t1, inner, cls = '') =>
 
 // Étiquette de pilier, en haut
 export const pillarTag = (P, t = 0) =>
-  `<div class="ptag" style="${anim(a('fadeDown', t + .1, .5))}"><b style="background:${P.a};color:${P.ink}">PILIER ${P.n}</b><span>${P.nom}</span></div>`;
+  `<div class="ptag" style="${anim(a('fadeDown', t + .1, .5))}"><b style="background:${G(P)};color:${P.ink}">PILIER ${P.n}</b><span>${P.nom}</span></div>`;
 
 // Titre cinétique : mots révélés un à un ; *mot* = mot surligné à la couleur du pilier
 export const kinetic = (txt, t, P, { size = 112, step = .09, cls = '' } = {}) => {
   const words = txt.split(' ').reduce((acc, w) => (/^[?!:;»]$/.test(w) && acc.length ? (acc[acc.length - 1] += '\u00a0' + w) : acc.push(w), acc), []);
   return `<h1 class="kin ${cls}" style="font-size:${size}px">${words.map((w, i) => {
     const hi = w.startsWith('*'), m = w.match(/^\*?([^*]*)\*?(.*)$/), ww = m[1], tail = m[2];
-    return `<span class="w" style="${anim(a('wordUp', t + i * step, .5))}${hi ? `--hl:${P.a};` : ''}"${hi ? ' data-hl' : ''}>${hi ? `<i style="${anim(a('hlBar', t + i * step + .25, .45))}background:${P.a}"></i>` : ''}<em style="${hi && P.ink === '#fff' ? anim(a('toWhite', t + i * step + .3, .35)) : ''}">${ww}</em>${tail ? `<em>${tail}</em>` : ''}</span>`;
+    return `<span class="w" style="${anim(a('wordUp', t + i * step, .5))}${hi ? `--hl:${P.a};` : ''}"${hi ? ' data-hl' : ''}>${hi ? `<i style="${anim(a('hlBar', t + i * step + .25, .45))}background:${G(P)}"></i>` : ''}<em style="${hi && P.ink === '#fff' ? anim(a('toWhite', t + i * step + .3, .35)) : ''}">${ww}</em>${tail ? `<em>${tail}</em>` : ''}</span>`;
   }).join(' ')}</h1>`;
 };
 
@@ -80,7 +81,7 @@ const ICONS = {
   repeat: '<path d="M24 42a26 26 0 0146-14l6-6v20H56l7-7a17 17 0 00-30 7M76 58a26 26 0 01-46 14l-6 6V58h20l-7 7a17 17 0 0030-7" fill="currentColor"/>',
 };
 export const crossedIcon = (name, label, t, P) =>
-  `<div class="xi" style="${anim(a('popIn', t, .45, 'pop'))}"><div class="xic" style="color:${P.a}"><svg viewBox="0 0 100 100" width="150" height="150">${ICONS[name]}</svg>
+  `<div class="xi" style="${anim(a('popIn', t, .45, 'pop'))}"><div class="xic" style="color:${P.b || P.a}"><svg viewBox="0 0 100 100" width="150" height="150">${ICONS[name]}</svg>
    <svg class="xbar" viewBox="0 0 100 100" width="150" height="150"><line x1="16" y1="84" x2="84" y2="16" stroke="${RED}" stroke-width="9" stroke-linecap="round" pathLength="1" style="stroke-dasharray:1;${anim(a('draw', t + .45, .35))}"/></svg></div><span>${label}</span></div>`;
 
 // Fenêtre de logiciel / application métier avec tableau de bord
@@ -88,10 +89,10 @@ export const appWindow = (t, P, { title = 'Mon application', x = 0, y = 0, w = 7
   const bars = [62, 88, 54, 96, 74];
   return `<div class="appw" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${anim(a('zoomIn', t, .6, 'pop'))}">
     <div class="abar"><i></i><i></i><i></i><span>${title}</span></div>
-    <div class="abody"><nav style="background:${P.soft}">${['Clients', 'Devis', 'Planning', 'Factures'].map((n, i) => `<b style="${anim(a('fadeRight', t + .4 + i * .1, .35))}${i === 0 ? `background:${P.a};color:#fff` : ''}">${n}</b>`).join('')}</nav>
+    <div class="abody"><nav style="background:${P.soft}">${['Clients', 'Devis', 'Planning', 'Factures'].map((n, i) => `<b style="${anim(a('fadeRight', t + .4 + i * .1, .35))}${i === 0 ? `background:${G(P)};color:#fff` : ''}">${n}</b>`).join('')}</nav>
     <main><div class="kpis">${['Dossiers', 'À relancer', 'Cette semaine'].map((k, i) => `<div style="${anim(a('popIn', t + .7 + i * .12, .4, 'pop'))}"><small>${k}</small><b style="color:${P.a}">●</b></div>`).join('')}</div>
-    <div class="chart">${bars.map((v, i) => `<span style="height:${v}%;background:${i === 3 ? P.a : P.soft};${anim(a('grow', t + 1 + i * .08, .5))}"></span>`).join('')}</div>
-    <div class="alert" style="${anim(a('slideIn', t + 1.8, .45, 'pop'))}"><b style="background:${P.a}">🔔</b>Devis à relancer aujourd'hui · <em>exemple illustratif</em></div></main></div></div>`;
+    <div class="chart">${bars.map((v, i) => `<span style="height:${v}%;background:${i === 3 ? `linear-gradient(${P.b || P.a},${P.a})` : P.soft};${anim(a('grow', t + 1 + i * .08, .5))}"></span>`).join('')}</div>
+    <div class="alert" style="${anim(a('slideIn', t + 1.8, .45, 'pop'))}"><b style="background:${G(P)}">🔔</b>Devis à relancer aujourd'hui · <em>exemple illustratif</em></div></main></div></div>`;
 };
 
 // Flux de données : points qui circulent le long de chemins SVG vers un centre
@@ -102,7 +103,7 @@ export const dataFlow = (t, P, paths, { dur = 1.4, n = 3, w = 1080, h = 900 } = 
 
 // Liste à cocher
 export const checklist = (items, t, P, step = 1.1) => `<ul class="chk">${items.map((it, i) =>
-  `<li style="${anim(a('fadeRight', t + i * step, .45))}"><b style="border-color:${P.a};${anim(a('fillBox', t + i * step + .5, .3))}--c:${P.a}"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" style="stroke-dasharray:1;${anim(a('draw', t + i * step + .6, .3))}"/></svg></b>${it}</li>`).join('')}</ul>`;
+  `<li style="${anim(a('fadeRight', t + i * step, .45))}"><b style="border-color:${P.a};${anim(a('fillBox', t + i * step + .5, .3))}--c:${P.b || P.a}"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" style="stroke-dasharray:1;${anim(a('draw', t + i * step + .6, .3))}"/></svg></b>${it}</li>`).join('')}</ul>`;
 
 // Comparatif « oui / non » de conclusion
 export const verdict = (rows, t, P) => `<div class="verd">${rows.map(([lbl, ok], i) =>
@@ -110,14 +111,14 @@ export const verdict = (rows, t, P) => `<div class="verd">${rows.map(([lbl, ok],
 
 // Signature discrète de fin
 export const signoff = (t, P, cta) => `<div class="sign" style="${anim(a('fadeUp', t, .5))}">
-  <p class="cta" style="background:${P.a};color:${P.ink}">${cta}</p>
+  <p class="cta" style="background:${G(P)};color:${P.ink}">${cta}</p>
   <div class="sl"><img src="../../assets/logo/WELLWISH_logo-horizontal_sombre.svg"/></div></div>`;
 
 export const CSS = (P) => `
 @import url(../../src/ds.css);
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1920px;overflow:hidden;background:${BG};font-family:Geist,sans-serif;color:${NAVY}}
-.bgdots{position:absolute;inset:0;background-image:radial-gradient(${P.a}22 2px,transparent 2.5px);background-size:44px 44px;mask-image:linear-gradient(#000,transparent 70%)}
+.bgdots{position:absolute;inset:0;background-image:radial-gradient(${P.b || P.a}22 2px,transparent 2.5px);background-size:44px 44px;mask-image:linear-gradient(#000,transparent 70%)}
 .blob{position:absolute;border-radius:50%;filter:blur(0);opacity:.55}
 .sc{position:absolute;inset:0;opacity:0}
 .ptag{position:absolute;top:120px;left:0;right:0;display:flex;justify-content:center;gap:16px;align-items:center;font:500 26px GeistMono;letter-spacing:.12em;text-transform:uppercase;z-index:20}
@@ -129,20 +130,20 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:${BG};font-famil
 .kin .w em{position:relative;z-index:1;font-style:normal}
 .caps{position:absolute;left:60px;right:60px;top:1440px;height:260px;z-index:30}
 .caps p{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font:700 50px/1.18 Geist;letter-spacing:-.01em;opacity:0;padding:0 20px}
-.caps p .ct{display:block}.caps p .ct span{background:${NAVY};color:#fff;padding:2px 14px;border-radius:10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.file{position:absolute;width:420px;display:flex;align-items:center;gap:18px;background:#fff;border-radius:22px;padding:18px 24px;box-shadow:0 18px 40px #071A2B1f,0 2px 0 #071A2B10;transform:rotate(var(--r));opacity:0}
+.caps p .ct{display:block}.caps p .ct span{background:${G(P)};color:#fff;padding:2px 14px;border-radius:10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.file{position:absolute;width:420px;display:flex;align-items:center;gap:18px;background:#fff;border-radius:22px;padding:18px 24px;box-shadow:0 18px 40px #12152B1f,0 2px 0 #12152B10;transform:rotate(var(--r));opacity:0}
 .fn{font:500 27px GeistMono;letter-spacing:-.02em;white-space:nowrap}
 .fw{position:absolute;right:-16px;top:-16px;width:52px;height:52px;border-radius:50%;background:${RED};color:#fff;font:800 32px Bricolage;display:grid;place-items:center;opacity:0}
-.pill{display:flex;align-items:center;gap:22px;font:700 46px Geist;padding:24px 34px;border-radius:24px;background:#fff;box-shadow:0 14px 34px #071A2B18;opacity:0}
+.pill{display:flex;align-items:center;gap:22px;font:700 46px Geist;padding:24px 34px;border-radius:24px;background:#fff;box-shadow:0 14px 34px #12152B18;opacity:0}
 .pill .pi{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;color:#fff;font:800 34px Bricolage;flex:none}
 .pill.ko .pi{background:${RED}}.pill.ok .pi{background:${GREEN}}
-.bub{position:absolute;background:#fff;border:4px solid ${NAVY};border-radius:36px;padding:30px 36px;font:700 48px/1.15 Geist;text-align:center;opacity:0;box-shadow:10px 10px 0 ${P.a}}
+.bub{position:absolute;background:#fff;border:4px solid ${NAVY};border-radius:36px;padding:30px 36px;font:700 48px/1.15 Geist;text-align:center;opacity:0;box-shadow:10px 10px 0 ${P.b || P.a}}
 .bub:after{content:"";position:absolute;left:70px;bottom:-34px;width:40px;height:40px;background:#fff;border:4px solid ${NAVY};border-top:0;border-left:0;transform:rotate(45deg) skew(12deg,12deg)}
 .char{position:absolute;opacity:0}
 .xi{display:flex;flex-direction:column;align-items:center;gap:18px;opacity:0;font:700 36px Geist;text-align:center;width:300px}
-.xic{position:relative;width:200px;height:200px;border-radius:44px;background:#fff;display:grid;place-items:center;box-shadow:0 14px 34px #071A2B18}
+.xic{position:relative;width:200px;height:200px;border-radius:44px;background:#fff;display:grid;place-items:center;box-shadow:0 14px 34px #12152B18}
 .xbar{position:absolute;left:25px;top:25px}
-.appw{position:absolute;background:#fff;border-radius:30px;box-shadow:0 30px 80px #071A2B2e;overflow:hidden;opacity:0;display:flex;flex-direction:column}
+.appw{position:absolute;background:#fff;border-radius:30px;box-shadow:0 30px 80px #12152B2e;overflow:hidden;opacity:0;display:flex;flex-direction:column}
 .abar{height:64px;background:${NAVY};display:flex;align-items:center;gap:12px;padding:0 24px}
 .abar i{width:16px;height:16px;border-radius:50%;background:#ffffff55}
 .abar span{color:#fff;font:500 24px GeistMono;margin-left:14px}
@@ -151,12 +152,12 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:${BG};font-famil
 .abody nav b{font:600 25px Geist;padding:14px 16px;border-radius:14px;opacity:0}
 .abody main{flex:1;padding:26px;display:flex;flex-direction:column;gap:24px}
 .kpis{display:flex;gap:14px}.kpis div{flex:1;border-radius:18px;background:#F4F6FA;padding:16px;opacity:0}
-.kpis small{font:500 20px Geist;color:#071A2B99;display:block}.kpis b{font-size:30px}
+.kpis small{font:500 20px Geist;color:#12152B99;display:block}.kpis b{font-size:30px}
 .chart{height:250px;display:flex;align-items:flex-end;gap:18px;padding:0 10px;border-bottom:3px solid #E3E7EF}
 .chart span{flex:1;border-radius:12px 12px 0 0;transform-origin:bottom}
 .alert{display:flex;align-items:center;gap:14px;background:#F4F6FA;border-radius:18px;padding:16px;font:600 23px Geist;opacity:0}
 .alert b{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:22px}
-.alert em{font:400 18px Geist;color:#071A2B88}
+.alert em{font:400 18px Geist;color:#12152B88}
 .flow{position:absolute;left:0;top:0}
 .flow circle{opacity:0;offset-rotate:0deg}
 .chk{list-style:none;display:flex;flex-direction:column;gap:30px}
@@ -164,13 +165,13 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:${BG};font-famil
 .chk li b{width:74px;height:74px;border-radius:20px;border:6px solid;display:grid;place-items:center;flex:none}
 .chk svg{width:50px;height:50px;fill:none;stroke:#fff;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
 .verd{display:flex;flex-direction:column;gap:26px;width:820px}
-.vr{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:28px;padding:30px 40px;font:700 52px Geist;box-shadow:0 14px 34px #071A2B18;opacity:0}
+.vr{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:28px;padding:30px 40px;font:700 52px Geist;box-shadow:0 14px 34px #12152B18;opacity:0}
 .vr b{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;color:#fff;font:800 46px Bricolage}
 .vr.ok b{background:${GREEN}}.vr.ko b{background:${RED}}
 .sign{position:absolute;left:0;right:0;top:1180px;display:flex;flex-direction:column;align-items:center;gap:40px;opacity:0}
 .sign .cta{font:700 46px Geist;padding:26px 44px;border-radius:999px}
 .sign img{height:58px}
-.mark{font:500 22px GeistMono;letter-spacing:.1em;text-transform:uppercase;color:#071A2B88}
+.mark{font:500 22px GeistMono;letter-spacing:.1em;text-transform:uppercase;color:#12152B88}
 @keyframes scIn{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
 @keyframes scOut{from{opacity:1}to{opacity:0;transform:translateY(-30px)}}
 @keyframes fadeDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:none}}
@@ -178,7 +179,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:${BG};font-famil
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
 @keyframes fadeRight{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:none}}
 @keyframes wordUp{from{opacity:0;transform:translateY(60%) rotate(4deg)}to{opacity:1;transform:none}}
-@keyframes toWhite{from{color:#071A2B}to{color:#fff}}
+@keyframes toWhite{from{color:#12152B}to{color:#fff}}
 @keyframes hlBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes capIn{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
 @keyframes capOut{from{opacity:1}to{opacity:0}}

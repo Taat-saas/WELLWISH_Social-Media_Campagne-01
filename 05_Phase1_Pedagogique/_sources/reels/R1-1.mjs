@@ -1,6 +1,6 @@
 // R1-1 · « Excel n'est pas un logiciel de gestion » — Pilier 01 (bleu électrique)
 // Timings calés sur voice/R1-1.mp3 (silences détectés).
-import { PILIERS, CSS, a, anim, scene, pillarTag, kinetic, captions, sheetIcon, fileCard, pill, character, bubble, crossedIcon, appWindow, dataFlow, checklist, verdict, signoff, RED } from '../lib.mjs';
+import { G, PILIERS, CSS, a, anim, scene, pillarTag, kinetic, captions, sheetIcon, fileCard, pill, character, bubble, crossedIcon, appWindow, dataFlow, checklist, verdict, signoff, RED } from '../lib.mjs';
 const P = PILIERS[1];
 export const meta = { id: 'R1-1', voice: 'voice/R1-1.mp3', total: 38.2, music: '../mus/app.mp3', musicOff: 16, cover: 3.4 };
 
@@ -42,13 +42,13 @@ const s1 = scene(S[1], S[2], `
     <div style="display:inline-block;${anim(a('popIn', 3.9, .5, 'pop'))}">${sheetIcon(260)}</div>
     <p class="mark" style="margin-top:20px">1 tableau · tout va bien</p></div>
   ${files.map(([n, x, y, r], i) => fileCard(n, 5.5 + i * .42, { x, y, rot: r, warn: i % 2 === 1 })).join('')}
-  <div style="position:absolute;top:1130px;left:0;right:0;text-align:center;font:800 64px Bricolage;letter-spacing:-.03em;${anim(a('popIn', 8.5, .5, 'pop'))}">6 fichiers, <span style="color:${P.a}">0 vue d'ensemble</span></div>`);
+  <div style="position:absolute;top:1130px;left:0;right:0;text-align:center;font:800 64px Bricolage;letter-spacing:-.03em;${anim(a('popIn', 8.5, .5, 'pop'))}">6 fichiers, <span style="background:${G(P)};-webkit-background-clip:text;color:transparent">0 vue d'ensemble</span></div>`);
 
 // S2 — Conséquences : pastilles + personnage qui doute
 const s2 = scene(S[2], S[3], `
   <div style="position:absolute;top:290px;left:90px;right:90px;display:flex;flex-direction:column;gap:26px">
     ${pill('Versions contradictoires', 10.3)}${pill('Infos ressaisies 3 fois', 12.3, { icon: '×3' })}</div>
-  ${character(14.0, { size: 400, top: P.a })}
+  ${character(14.0, { size: 400, top: P.b })}
   <style>.sc .char{left:90px;top:780px}</style>
   ${bubble('C\'est lequel, le bon fichier ?', 15.3, { x: 430, y: 690, w: 560 })}`);
 
@@ -80,5 +80,5 @@ const s5 = scene(S[5], S[7] + 1, `
 export const html = () => `<!doctype html><html><head><meta charset="utf-8"><style>${CSS(P)}</style></head><body>
 <div class="bgdots"></div>
 <div class="blob" style="width:900px;height:900px;left:-420px;top:-380px;background:${P.soft}"></div>
-<div class="blob" style="width:700px;height:700px;right:-360px;bottom:-200px;background:${P.soft}"></div>
+<div class="blob" style="width:700px;height:700px;right:-360px;bottom:-200px;background:#E8EEFF"></div>
 ${pillarTag(P, 0)}${s0}${s1}${s2}${s3}${s4}${s5}${caps}</body></html>`;
