@@ -35,7 +35,7 @@ const html = (id, [p, hook, vis, sub]) => { const P = PILIERS[p]; const fs2 = ho
   <div style="position:absolute;top:470px;left:0;right:0;height:380px;display:flex;justify-content:center;align-items:center">${vis}</div>
   <div style="position:absolute;top:890px;left:70px;right:70px;text-align:center;font:800 ${fs2}px/1.02 Bricolage;letter-spacing:-.04em">${hl(hook, P)}</div>
   ${sub ? `<div style="position:absolute;top:1330px;left:0;right:0;text-align:center"><span style="display:inline-block;font:600 34px GeistMono;letter-spacing:.06em;color:#585C78;background:#fff;border:3px solid #C9CDE3;border-radius:14px;padding:10px 24px">${sub}</span></div>` : ''}
-  <img src="../../assets/logo/WELLWISH_logo-horizontal_gradient.svg" style="position:absolute;bottom:400px;left:50%;transform:translateX(-50%);height:52px"/>
+  <img src="../../assets/logo/WELLWISH_logo-horizontal_gradient.svg" style="position:absolute;bottom:340px;left:50%;transform:translateX(-50%);height:52px"/>
   </body></html>`; };
 
 const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
