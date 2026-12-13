@@ -112,7 +112,7 @@ export const verdict = (rows, t, P) => `<div class="verd">${rows.map(([lbl, ok],
 // Signature discrète de fin
 export const signoff = (t, P, cta) => `<div class="sign" style="${anim(a('fadeUp', t, .5))}">
   <p class="cta" style="background:${G(P)};color:${P.ink}">${cta}</p>
-  <div class="sl"><img src="../../assets/logo/WELLWISH_logo-horizontal_sombre.svg"/></div></div>`;
+  <div class="sl"><img src="../../assets/logo/WELLWISH_logo-horizontal_gradient.svg"/></div></div>`;
 
 export const CSS = (P) => `
 @import url(../../src/ds.css);
