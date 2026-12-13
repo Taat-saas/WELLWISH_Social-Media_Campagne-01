@@ -1,10 +1,10 @@
 // R1-1 · « Excel n'est pas un logiciel de gestion » — Pilier 01 (bleu électrique)
 // Timings calés sur voice/R1-1.mp3 (silences détectés).
-import { G, PILIERS, CSS, a, anim, scene, pillarTag, kinetic, captions, sheetIcon, fileCard, pill, character, bubble, crossedIcon, appWindow, dataFlow, checklist, verdict, signoff, RED } from '../lib.mjs';
+import { G, PILIERS, CSS, a, anim, scene, pillarTag, kinetic, captions, sheetIcon, fileCard, pill, character, bubble, crossedIcon, appWindow, dataFlow, checklist, verdict, signoff, RED, ctaEnd, page } from '../lib.mjs';
 const P = PILIERS[1];
-export const meta = { id: 'R1-1', voice: 'voice/R1-1.mp3', total: 38.2, music: '../mus/app.mp3', musicOff: 16, cover: 3.4 };
+export const meta = { id: 'R1-1', voice: 'voice/R1-1.mp3', total: 43.3, cta: { t: 35.5, file: 'voice/cta/R1-1.mp3' }, music: '../mus/app.mp3', musicOff: 16, cover: 3.4 };
 
-const S = [0, 3.8, 10.1, 17.0, 24.4, 31.66, 35.3, 38.2];
+const S = [0, 3.8, 10.1, 17.0, 24.4, 31.66, 35.3, 35.4];
 const caps = captions([
   ['Au début, un tableau suffit.', 3.8, 5.35],
   ['Puis arrivent les clients, les devis, le planning…', 5.4, 8.3],
@@ -72,13 +72,10 @@ const s4 = scene(S[4], S[5], `
     ${appWindow(30.1, P, { title: 'Ton application métier', x: 160, y: 470, w: 760, h: 620 })}</div>`);
 
 // S5 — Conclusion
-const s5 = scene(S[5], S[7] + 1, `
+const s5 = scene(S[5], 35.4, `
   <div style="position:absolute;top:330px;left:0;right:0;display:flex;justify-content:center;${anim(a('popIn', 31.7, .4, 'pop'))}">${sheetIcon(170)}</div>
   <div style="position:absolute;top:600px;left:0;right:0;display:flex;justify-content:center">${verdict([['Outil d\'analyse', true], ['Système de gestion', false]], 32.2, P)}</div>
-  ${signoff(35.4, P, 'Fais le test des 3 tâches · enregistre ce Reel')}`);
+`);
+const s6 = ctaEnd(35.5, P, 'centraliser ta gestion dans *une* application', 5.1, 42.3);
 
-export const html = () => `<!doctype html><html><head><meta charset="utf-8"><style>${CSS(P)}</style></head><body>
-<div class="bgdots"></div>
-<div class="blob" style="width:900px;height:900px;left:-420px;top:-380px;background:${P.soft}"></div>
-<div class="blob" style="width:700px;height:700px;right:-360px;bottom:-200px;background:#E8EEFF"></div>
-${pillarTag(P, 0)}${s0}${s1}${s2}${s3}${s4}${s5}${caps}</body></html>`;
+export const html = () => page(P, `${s0}${s1}${s2}${s3}${s4}${s5}${s6}${caps}`);

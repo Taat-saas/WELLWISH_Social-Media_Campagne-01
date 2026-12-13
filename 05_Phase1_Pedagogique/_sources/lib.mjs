@@ -10,6 +10,7 @@ export const PILIERS = {
   4: { n: '04', nom: 'Marketing digital & contenu', a: '#8B3DFF', soft: '#F1E9FF', deep: '#5E1FC7', ink: '#fff' },
   5: { n: '05', nom: 'E-commerce & marques', a: '#FFC300', soft: '#FFF7D6', deep: '#8A6A00', ink: '#12152B' },
 };
+export const BRAND = { a: '#315CFF', b: '#7C3AED', soft: '#F2EEFF', deep: '#5B21B6', ink: '#fff' };
 export const G = P => P.b ? `linear-gradient(120deg,${P.a} 0%,${P.b} 100%)` : P.a;
 export const NAVY = '#12152B', RED = '#F04438', GREEN = '#12B76A', BG = '#FCFAF8';
 
@@ -24,7 +25,7 @@ export const scene = (t0, t1, inner, cls = '') =>
 
 // Étiquette de pilier, en haut
 export const pillarTag = (P, t = 0) =>
-  `<div class="ptag" style="${anim(a('fadeDown', t + .1, .5))}"><b style="background:${G(P)};color:${P.ink}">PILIER ${P.n}</b><span>${P.nom}</span></div>`;
+  `<div class="ptag" style="${anim(a('fadeDown', t + .1, .5))}"><b style="background:${G(BRAND)};color:#fff">PILIER ${P.n}</b><span>${P.nom}</span></div>`;
 
 // Titre cinétique : mots révélés un à un ; *mot* = mot surligné à la couleur du pilier
 export const kinetic = (txt, t, P, { size = 112, step = .09, cls = '' } = {}) => {
@@ -103,7 +104,7 @@ export const dataFlow = (t, P, paths, { dur = 1.4, n = 3, w = 1080, h = 900 } = 
 
 // Liste à cocher
 export const checklist = (items, t, P, step = 1.1) => `<ul class="chk">${items.map((it, i) =>
-  `<li style="${anim(a('fadeRight', t + i * step, .45))}"><b style="border-color:${P.a};${anim(a('fillBox', t + i * step + .5, .3))}--c:${P.b || P.a}"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" style="stroke-dasharray:1;${anim(a('draw', t + i * step + .6, .3))}"/></svg></b>${it}</li>`).join('')}</ul>`;
+  `<li style="${anim(a('fadeRight', t + i * step, .45))}"><b style="border-color:${P.a};${anim(a('fillBox', t + i * step + .5, .3))}--c:${P.b || P.a}"><svg style="stroke:${P.ink}" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" style="stroke-dasharray:1;${anim(a('draw', t + i * step + .6, .3))}"/></svg></b>${it}</li>`).join('')}</ul>`;
 
 // Comparatif « oui / non » de conclusion
 export const verdict = (rows, t, P) => `<div class="verd">${rows.map(([lbl, ok], i) =>
@@ -111,7 +112,7 @@ export const verdict = (rows, t, P) => `<div class="verd">${rows.map(([lbl, ok],
 
 // Signature discrète de fin
 export const signoff = (t, P, cta) => `<div class="sign" style="${anim(a('fadeUp', t, .5))}">
-  <p class="cta" style="background:${G(P)};color:${P.ink}">${cta}</p>
+  <p class="cta" style="background:${G(BRAND)};color:#fff">${cta}</p>
   <div class="sl"><img src="../../assets/logo/WELLWISH_logo-horizontal_gradient.svg"/></div></div>`;
 
 export const CSS = (P) => `
@@ -130,7 +131,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:${BG};font-famil
 .kin .w em{position:relative;z-index:1;font-style:normal}
 .caps{position:absolute;left:60px;right:60px;top:1440px;height:260px;z-index:30}
 .caps p{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font:700 50px/1.18 Geist;letter-spacing:-.01em;opacity:0;padding:0 20px}
-.caps p .ct{display:block}.caps p .ct span{background:${G(P)};color:#fff;padding:2px 14px;border-radius:10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.caps p .ct{display:block}.caps p .ct span{color:${P.ink};background:${G(P)};color:#fff;padding:2px 14px;border-radius:10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .file{position:absolute;width:420px;display:flex;align-items:center;gap:18px;background:#fff;border-radius:22px;padding:18px 24px;box-shadow:0 18px 40px #12152B1f,0 2px 0 #12152B10;transform:rotate(var(--r));opacity:0}
 .fn{font:500 27px GeistMono;letter-spacing:-.02em;white-space:nowrap}
 .fw{position:absolute;right:-16px;top:-16px;width:52px;height:52px;border-radius:50%;background:${RED};color:#fff;font:800 32px Bricolage;display:grid;place-items:center;opacity:0}
@@ -195,5 +196,83 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:${BG};font-famil
 @keyframes travel{0%{offset-distance:0%;opacity:0}12%{opacity:1}88%{opacity:1}100%{offset-distance:100%;opacity:0}}
 @keyframes fillBox{from{background:transparent}to{background:var(--c)}}
 @keyframes suck{to{opacity:0;transform:translate(var(--tx),var(--ty)) scale(.2) rotate(0)}}
-@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+/*CSS2*/@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
 `;
+
+// ——— Composants ajoutés pour la série complète ———
+
+// Navigateur web (barre d'adresse + contenu libre)
+export const browser = (t, P, inner, { x = 90, y = 330, w = 900, h = 980, url = 'www.ton-site.fr' } = {}) =>
+  `<div class="brw" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${anim(a('zoomIn', t, .55, 'pop'))}">
+    <div class="bbar"><i></i><i></i><i></i><span>🔒 ${url}</span></div><div class="bbody">${inner}</div></div>`;
+
+// Texte tapé lettre par lettre
+export const typed = (txt, t, cps = 22) => [...txt].map((c, i) =>
+  `<span style="opacity:0;${anim(a('fadeIn', t + i / cps, .01, 'lin'))}">${c === ' ' ? '&nbsp;' : c}</span>`).join('') +
+  `<b class="caret" style="${anim(a('blink', t, .5, 'steps(1)', 'infinite'))}"></b>`;
+
+// Valeurs successives (compteur) : [[valeur, t]] — chaque valeur remplace la précédente
+export const ticker = (vals, style = '') => `<span class="tick" style="${style}">${vals.map(([v, t], i) => {
+  const end = vals[i + 1] ? vals[i + 1][1] : null;
+  return `<b style="${anim(a('fadeIn', t, .01, 'lin'), ...(end ? [a('fadeOutI', end, .01, 'lin', 'forwards')] : []))}">${v}</b>`; }).join('')}</span>`;
+
+// Résultat de recherche
+export const result = (title, url, t, { ghost = false, sponsor = false, P } = {}) =>
+  `<div class="res ${ghost ? 'ghost' : ''}" style="${anim(a('fadeUp', t, .4))}">${sponsor ? `<em class="spon">Sponsorisé</em>` : ''}<small>${url}</small><b>${title}</b><p></p><p style="width:60%"></p></div>`;
+
+// Post de réseau social (carré)
+export const post = (label, t, P, { bg, icon = '' } = {}) =>
+  `<div class="post" style="background:${bg || P.soft};${anim(a('popIn', t, .4, 'pop'))}"><span>${icon}</span><b>${label}</b></div>`;
+
+// Étiquette « Simulation » / « Exemple »
+export const stamp = (txt, t) => `<span class="stamp" style="${anim(a('popIn', t, .35, 'pop'))}">${txt}</span>`;
+
+// Grand chiffre
+export const big = (txt, t, P, size = 180) => `<div class="big" style="font-size:${size}px;${anim(a('popIn', t, .5, 'pop'))}">${txt}</div>`;
+
+export const CSS2 = (P) => `
+.brw{position:absolute;background:#fff;border-radius:28px;box-shadow:0 30px 80px #12152B2e;overflow:hidden;opacity:0;display:flex;flex-direction:column}
+.bbar{height:70px;background:#EEF0F5;display:flex;align-items:center;gap:12px;padding:0 24px;flex:none}
+.bbar i{width:16px;height:16px;border-radius:50%;background:#C9CDE3}
+.bbar span{margin-left:16px;flex:1;background:#fff;border-radius:999px;padding:10px 22px;font:500 24px GeistMono;color:#585C78}
+.bbody{position:relative;flex:1;padding:40px}
+.caret{display:inline-block;width:4px;height:1em;background:currentColor;vertical-align:-.12em;margin-left:3px}
+.tick{position:relative;display:inline-grid}.tick b{grid-area:1/1;opacity:0;font:inherit}
+.res{background:#fff;border-radius:22px;padding:24px 28px;box-shadow:0 10px 26px #12152B14;display:flex;flex-direction:column;gap:8px;opacity:0;position:relative}
+.res small{font:500 20px GeistMono;color:#585C78}.res b{font:700 34px Geist;color:#1a0dab}
+.res p{height:14px;border-radius:7px;background:#E6E8F0}
+.res.ghost{background:transparent;border:4px dashed #C9CDE3;box-shadow:none}.res.ghost b{color:#8A8FA8}
+.spon{position:absolute;right:24px;top:22px;font:700 20px Geist;font-style:normal;color:#585C78;background:#EEF0F5;padding:4px 12px;border-radius:8px}
+.post{width:270px;height:270px;border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;opacity:0;box-shadow:0 10px 26px #12152B14}
+.post span{font-size:70px}.post b{font:700 28px Geist;text-align:center;padding:0 12px}
+.stamp{display:inline-block;font:600 24px GeistMono;letter-spacing:.12em;text-transform:uppercase;color:#585C78;border:3px solid #C9CDE3;border-radius:10px;padding:6px 14px;opacity:0;background:#fff}
+.big{font-family:Bricolage;font-weight:800;letter-spacing:-.04em;line-height:1;text-align:center;opacity:0}
+@keyframes tap{0%,100%{transform:translate(0,0) scale(1)}45%{transform:translate(-10px,-14px) scale(.92)}}
+@keyframes blink{0%{opacity:1}50%{opacity:0}}
+@keyframes fadeOutI{to{opacity:0}}
+@keyframes slideUpBig{from{transform:translateY(100%)}to{transform:none}}
+@keyframes crack{0%{transform:none}30%{transform:rotate(-2deg)}100%{transform:rotate(-9deg) translateY(30px)}}
+@keyframes drift{to{transform:translateX(260px);opacity:0}}
+@keyframes shrinkW{from{width:var(--w0)}to{width:var(--w1)}}
+`;
+
+// Coquille HTML commune : fond, étiquette du pilier, scènes, sous-titres
+export const page = (P, body) => `<!doctype html><html><head><meta charset="utf-8"><style>${CSS(P)}${CSS2(P)}</style></head><body>
+<div class="bgdots"></div>
+<div class="blob" style="width:900px;height:900px;left:-420px;top:-380px;background:${P.soft}"></div>
+<div class="blob" style="width:700px;height:700px;right:-360px;bottom:-200px;background:${P.soft}"></div>
+${pillarTag(P, 0)}${body}</body></html>`;
+
+// Appel à l'action final (voix Léa) : « Chez WELLWISH, on t'aide à … » puis « Abonne-toi pour ne rien manquer »
+// t : début de la voix de fin ; split : début de « Abonne-toi » (relatif) ; help : texte affiché (*mot* surligné)
+export const ctaEnd = (t, P, help, split, end) => scene(t - .2, end + 2, `
+  <div style="position:absolute;top:330px;left:0;right:0;text-align:center;font:600 46px Geist;color:#585C78;${anim(a('fadeUp', t, .45))}">Chez WELLWISH, on t'aide à</div>
+  <div style="position:absolute;top:420px;left:0;right:0">${kinetic(help, t + .5, P, { size: 88, step: .09 })}</div>
+  <div style="position:absolute;top:840px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:18px">
+    <div style="position:relative;display:inline-flex;align-items:center;gap:18px;background:${G(BRAND)};color:#fff;font:800 66px Bricolage;letter-spacing:-.02em;padding:30px 60px;border-radius:999px;box-shadow:0 20px 50px #7C3AED44;${anim(a('popIn', t + 1.4, .5, 'pop'), a('pulse', t + 2.2, 1.1, 'ease-in-out', '3 both'))}">wellwish.fr <span style="font-size:60px">→</span>
+      <svg viewBox="0 0 100 100" width="120" height="120" style="position:absolute;right:-50px;bottom:-80px;${anim(a('popIn', t + 1.9, .35, 'pop'), a('tap', t + 2.3, .9, 'ease-in-out', '3 both'))}"><path d="M38 92 L30 58 Q28 50 35 49 Q41 48 43 55 L46 66 L46 18 Q46 10 53 10 Q60 10 60 18 L60 50 L72 52 Q82 54 82 64 L80 80 Q78 92 68 92Z" fill="#fff" stroke="#12152B" stroke-width="4" stroke-linejoin="round"/></svg></div>
+    <span style="font:600 34px GeistMono;letter-spacing:.14em;text-transform:uppercase;color:#585C78;${anim(a('fadeUp', t + 1.7, .4))}">Lien en bio</span></div>
+  <div style="position:absolute;top:1160px;left:0;right:0;display:flex;justify-content:center">
+    <div style="display:flex;align-items:center;gap:22px;background:#fff;border:4px solid #12152B;border-radius:999px;padding:20px 40px 20px 22px;font:700 42px Geist;box-shadow:8px 8px 0 ${P.a};${anim(a('slideIn', t + split, .5, 'pop'))}">
+      <b style="width:78px;height:78px;border-radius:50%;background:${P.a};color:${P.ink};display:grid;place-items:center;font-size:40px;${anim(a('shake', t + split + .5, .6, 'ease-in-out', '2 both'))}">🔔</b>Abonne-toi pour ne rien manquer</div></div>
+  <div style="position:absolute;top:1390px;left:0;right:0;display:flex;justify-content:center;${anim(a('fadeUp', t + split + .4, .5))}"><img src="../../assets/logo/WELLWISH_logo-horizontal_gradient.svg" style="height:60px"/></div>`);
