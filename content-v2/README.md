@@ -6,7 +6,7 @@ Brief du 14/12/2026. **Statut : phases 1 à 6 livrées (audit, système graphiqu
 |---|---|
 | `archives/AUDIT_V1.md` | Audit des contenus V1, sujets à ne pas refaire, points à arbitrer |
 | `brand-system/` | Système graphique V2 : 6 séries, palette secondaire, règles ; planche `planche_6_series.jpg` |
-| `editorial-calendar/` | Calendrier 21/12/2026 → 14/03/2027 : `CALENDRIER_V2.md`, `.csv`, `.json` (84 contenus + 24 LinkedIn), généré par `build_calendar.py` |
+| `editorial-calendar/` | Calendrier 24/12/2026 → 17/03/2027 : `CALENDRIER_V2.md`, `.csv`, `.json` (204 contenus dont 168 publications feed à 2 par jour, 36 stories, 24 LinkedIn), généré par `build_calendar.py` |
 | `motion-components/` | Bibliothèque de composants (`lib.mjs` : séries, badges, fins, sous-titres synchronisés au mot), rendu, mixage, scènes des pilotes, voix |
 | `scripts/` | Scripts, storyboards et légendes des pilotes |
 | `reels/`, `motion-posts/`, `carousels/`, `stories/` | Exports des pilotes (vidéos avec couverture en dernière image, PNG) |
