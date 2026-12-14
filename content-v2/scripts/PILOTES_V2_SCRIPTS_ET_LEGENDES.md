@@ -26,11 +26,11 @@ Sources : `motion-components/scenes/`. Vidéos : `reels/`, `motion-posts/`. Visu
 **Instagram** : Démo ⚗️ Que devient une demande de devis après l'envoi du formulaire ? Fiche client créée, demande classée, accusé de réception, rappel à 48 h. (Prototype, données fictives.) 💬 Dis-nous quelle étape tu fais encore à la main. WELLWISH t'aide à automatiser tes demandes · lien en bio. #automatisation #crm #entrepreneur #WELLWISH
 **LinkedIn** : Démonstration (prototype) : un formulaire de devis qui crée la fiche client, classe la demande, accuse réception et programme une relance. Aucune ressaisie, aucune demande oubliée. #Automatisation #CRM #WELLWISH
 
-## 4. WELL TRANSFORM — V2-S09-M1 · « Avant/après : un post illisible devenu clair » (Motion Post, 15 s, sans voix) — exemple fictif
+## 4. WELL TRANSFORM — V2-S09-M1 · « Avant/après : un post illisible devenu clair » (Motion Post, 24 s, voix de Léa) — exemple fictif
 **Storyboard** : post saturé (polices, couleurs, 5 messages) → curseur qui glisse → même info en version claire (1 titre, 1 visuel, 1 bouton) → « 1 police · 1 message · 1 action » → fin « Partage à un ami entrepreneur ».
 **Instagram** : Même info. Bien mieux lue. ⇄ 1 police, 1 message, 1 action. (Exemple fictif.) 🔁 Partage à un ami entrepreneur. WELLWISH t'aide à créer des visuels clairs · lien en bio. #design #reseauxsociaux #contenu #WELLWISH
 
-## 5. WELL TIPS — V2-S01-M1 · « Un post = une idée » (Motion Post, 15 s, sans voix)
+## 5. WELL TIPS — V2-S01-M1 · « Un post = une idée » (Motion Post, 20 s, voix de Léa)
 **Storyboard** : un post qui dit tout (promo, horaires, nouveauté, recrutement) et tremble → « 4 messages = 0 retenu » → 4 posts séparés, une idée chacun → « Un post = une idée » → fin « Enregistre et teste la règle ».
 **Instagram** : Ton post essaie de tout dire ? ✦ Un post = une idée. Une promo, des horaires, une nouveauté : 3 posts, pas un seul. 💾 Enregistre et teste la règle. WELLWISH t'aide à publier des contenus clairs · lien en bio. #contenu #communication #entrepreneur #WELLWISH
 

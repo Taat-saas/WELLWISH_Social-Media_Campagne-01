@@ -7,7 +7,7 @@ Planche : `planche_6_series.jpg`. Code : `motion-components/lib.mjs` (`SERIES`, 
 - **Dégradé WELLWISH (bleu → violet)** : réservé au mot « WELL » du badge, au bouton « wellwish.fr → » et au symbole du logo.
 - Logo en couleur (symbole en dégradé, mot navy). Jamais d'intro avec le logo.
 - Typographies : Bricolage Grotesque ExtraBold (titres), Geist (texte), Geist Mono (étiquettes).
-- Sous-titres incrustés, voix Léa, couverture « hook » dédiée, format 1080×1920 (Reels, Motion Posts, stories) et 1080×1350 (carrousels).
+- **Toutes les vidéos ont la voix de Léa, Motion Posts compris** (validé par Filipe le 14/12 ; Motion Posts ≈ 20 s). Sous-titres incrustés, couverture « hook » dédiée, format 1080×1920 (Reels, Motion Posts, stories) et 1080×1350 (carrousels).
 
 ## Palette secondaire réseaux sociaux : une couleur par série
 

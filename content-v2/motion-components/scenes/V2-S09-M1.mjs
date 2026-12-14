@@ -1,9 +1,11 @@
 // V2-S09-M1 · WELL TRANSFORM · « Avant/après : un post illisible devenu clair » — Motion Post sans voix (exemple fictif)
-import { SERIES, ctaV2, a, anim, scene, kinetic, pageV2, stamp } from '../lib.mjs';
-const S = SERIES.TRANSFORM;
-export const meta = { id: 'V2-S09-M1', voice: 'voice/silence.mp3', total: 15, music: '../mus/brand.mp3', musicOff: 30, cover: 8.2,
-  sfx: [['whoosh', .1, .45], ['sigh', 1.8, .4], ['whoosh', 3.4, .5], ['success', 5.4, .45], ['tick', 6.0, .5], ['tick', 6.5, .5], ['tick', 7.0, .5], ['whoosh', 9.4, .45], ['button', 10.9, .5], ['notif', 11.4, .5]] };
-const W = 820, H = 1020, X = 130, Y = 430;
+import { SERIES, ctaV2, a, anim, scene, kinetic, pageV2, stamp, captions, autoCaps, words, at } from '../lib.mjs';
+const S = SERIES.TRANSFORM, Wd = words('V2-S09-M1'), T = (p, n) => at(Wd, p, n);
+const CT = T('Chez WELLWISH'), END = Wd[Wd.length - 1].end, WIPE = T('Après') - .2;
+export const meta = { id: 'V2-S09-M1', voice: 'voice/V2-S09-M1.mp3', total: +(END + 1.4).toFixed(2), music: '../mus/brand.mp3', musicOff: 30, cover: 9.0,
+  sfx: [['whoosh', .1, .45], ['tick', T('trois'), .45], ['tick', T('cinq'), .45], ['sigh', T("L'œil"), .4], ['whoosh', WIPE, .5], ['tick', T('une police'), .5], ['tick', T('un message'), .5], ['tick', T('une action'), .5], ['success', T('on la lit'), .45], ['whoosh', CT - .2, .45], ['button', CT + 1.4, .5], ['notif', T('Partage'), .55]] };
+const caps = captions(autoCaps(Wd, { until: CT, hl: ['une police, un message, une action.'] }));
+const W = 820, H = 930, X = 130, Y = 420;
 const before = `<div style="position:absolute;inset:0;background:#F6E7FF;padding:46px;font-family:Geist">
   <div style="font:400 44px 'Comic Sans MS',cursive;color:#E11D48;transform:rotate(-3deg)">SUPER PROMO !!!</div>
   <div style="font:700 30px Georgia,serif;color:#0EA5E9;margin-top:18px">Venez découvrir notre nouvelle carte d'automne et nos offres exceptionnelles</div>
@@ -18,14 +20,14 @@ const after = `<div style="position:absolute;inset:0;background:#fff;padding:60p
   <div style="display:flex;justify-content:space-between;align-items:center"><span style="font:600 32px Geist;color:#585C78">Du mardi au samedi</span><span style="background:#12B76A;color:#fff;font:700 34px Geist;padding:18px 32px;border-radius:999px">Réserver →</span></div></div>`;
 const frame = `<div style="position:absolute;left:${X}px;top:${Y}px;width:${W}px;height:${H}px;border-radius:34px;overflow:hidden;box-shadow:0 30px 70px #12152B2a;${anim(a('popIn', .3, .5, 'pop'))}">
   ${before}
-  <div style="position:absolute;inset:0;clip-path:inset(0 0 0 100%);${anim('wipe 2.2s cubic-bezier(.65,0,.35,1) 3.4s both')}">${after}</div>
-  <div style="position:absolute;top:0;bottom:0;width:8px;background:#12152B;left:100%;${anim('bar 2.2s cubic-bezier(.65,0,.35,1) 3.4s both')}"><b style="position:absolute;top:50%;left:-34px;width:76px;height:76px;margin-top:-38px;border-radius:50%;background:#12152B;color:#fff;display:grid;place-items:center;font:800 34px Geist">⇄</b></div></div>
+  <div style="position:absolute;inset:0;clip-path:inset(0 0 0 100%);${anim(`wipe 1.6s cubic-bezier(.65,0,.35,1) ${WIPE}s both`)}">${after}</div>
+  <div style="position:absolute;top:0;bottom:0;width:8px;background:#12152B;left:100%;${anim(`bar 1.6s cubic-bezier(.65,0,.35,1) ${WIPE}s both`)}"><b style="position:absolute;top:50%;left:-34px;width:76px;height:76px;margin-top:-38px;border-radius:50%;background:#12152B;color:#fff;display:grid;place-items:center;font:800 34px Geist">⇄</b></div></div>
   <style>@keyframes wipe{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0 0 0 0)}}@keyframes bar{from{left:100%}to{left:0%}}</style>`;
 const lbl = (txt, t, c, bg, x) => `<span style="position:absolute;top:${Y - 70}px;left:${x}px;font:800 34px Bricolage;letter-spacing:.06em;color:${c};background:${bg};padding:8px 22px;border-radius:12px;${anim(a('popIn', t, .35, 'pop'))}">${txt}</span>`;
-const s0 = scene(0, 9.4, `
+const s0 = scene(0, CT - .25, `
   <div style="position:absolute;top:255px;left:0;right:0;text-align:center">${stamp('Exemple fictif', .3)}</div>
-  ${frame}${lbl('AVANT', .4, '#fff', '#8A8FA8', X)}${lbl('APRÈS', 5.4, '#fff', S.a, X + W - 190)}
-  <div style="position:absolute;top:1500px;left:60px;right:60px;display:flex;justify-content:center;gap:16px;font:700 34px Geist">
-    ${[['1 police', 6.0], ['1 message', 6.5], ['1 action', 7.0]].map(([l, t]) => `<span style="background:${S.soft};color:${S.deep};padding:14px 26px;border-radius:999px;${anim(a('popIn', t, .35, 'pop'))}">✓ ${l}</span>`).join('')}</div>`);
-const s1 = ctaV2(9.5, S, 'des visuels *clairs*, qui donnent envie d\'agir', ['🔁', 'Partage à un ami entrepreneur'], 1.3, 14.5);
-export const html = () => pageV2('TRANSFORM', 'Marketing & contenu', `${s0}${s1}`);
+  ${frame}${lbl('AVANT', .4, '#fff', '#8A8FA8', X)}${lbl('APRÈS', WIPE + 1.4, '#fff', S.a, X + W - 190)}
+  <div style="position:absolute;top:1372px;left:60px;right:60px;display:flex;justify-content:center;gap:16px;font:700 34px Geist;z-index:31;${anim(a('scOut', T('Même info') - .1, .3, 'in', 'forwards'))}">
+    ${[['1 police', T('une police')], ['1 message', T('un message')], ['1 action', T('une action')]].map(([l, t]) => `<span style="background:${S.soft};color:${S.deep};padding:14px 26px;border-radius:999px;${anim(a('popIn', t, .35, 'pop'))}">✓ ${l}</span>`).join('')}</div>`);
+const s1 = ctaV2(CT, S, 'des visuels *clairs*, qui donnent envie d\'agir', ['🔁', 'Partage à un ami entrepreneur'], T('Partage') - CT, END);
+export const html = () => pageV2('TRANSFORM', 'Marketing & contenu', `${s0}${s1}${caps}`);
