@@ -1,0 +1,304 @@
+[
+  {
+    "n": 1,
+    "id": "V2-S01-C1",
+    "dueAt": "2026-12-24T12:30:00+01:00",
+    "type": "post",
+    "ig": "Un beau site ne suffit pas. Décryptage en 7 pages 👉 💾 Enregistre avant de refaire ton site. WELLWISH t'aide à construire un site qui travaille pour toi · lien en bio. #siteinternet #webdesign #conversion #WELLWISH",
+    "fb": "Un beau site ne suffit pas. Décryptage en 7 pages 👉 💾 Enregistre avant de refaire ton site. WELLWISH t'aide à construire un site qui travaille pour toi · wellwish.fr. #siteinternet #webdesign #conversion #WELLWISH",
+    "assets": [
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C1/V2-S01-C1_01.png",
+        "altText": "Pourquoi un beau site peut ne rapporter aucun client"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C1/V2-S01-C1_02.png",
+        "altText": "Le design attire l'œil, le message déclenche l'action"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C1/V2-S01-C1_03.png",
+        "altText": "Argument 1 : on ne comprend pas ce que tu fais"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C1/V2-S01-C1_04.png",
+        "altText": "Argument 2 : rien ne dit quoi faire ensuite"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C1/V2-S01-C1_05.png",
+        "altText": "Argument 3 : personne ne le trouve"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C1/V2-S01-C1_06.png",
+        "altText": "Le bon ordre : message, parcours, visibilité, design"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C1/V2-S01-C1_07.png",
+        "altText": "WELLWISH t'aide à construire un site qui travaille pour toi"
+      }
+    ],
+    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 21/12 22 h"
+  },
+  {
+    "n": 2,
+    "id": "V2-S01-R1",
+    "dueAt": "2026-12-24T18:00:00+01:00",
+    "type": "reel",
+    "ig": "20 h 30, le téléphone sonne… et personne ne décroche. 📞 Chaque appel manqué en plein service peut être une table perdue. La méthode : sortir la réservation du téléphone (réservation en ligne, confirmation et rappel automatiques). 👉 Ce soir, compte tes appels manqués. WELLWISH t'aide à mettre en place des réservations qui tournent toutes seules · lien en bio. #restaurant #restaurateur #reservation #automatisation #WELLWISH",
+    "fb": "20 h 30, le téléphone sonne… et personne ne décroche. 📞 Chaque appel manqué en plein service peut être une table perdue. La méthode : sortir la réservation du téléphone (réservation en ligne, confirmation et rappel automatiques). 👉 Ce soir, compte tes appels manqués. WELLWISH t'aide à mettre en place des réservations qui tournent toutes seules · wellwish.fr. #restaurant #restaurateur #reservation #automatisation #WELLWISH",
+    "assets": [
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/reels/V2-S01-R1/V2-S01-R1_1080x1920.mp4",
+        "thumbnailOffset": 50425
+      }
+    ],
+    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 21/12 22 h"
+  },
+  {
+    "n": 3,
+    "id": "V2-S01-M1",
+    "dueAt": "2026-12-25T12:30:00+01:00",
+    "type": "reel",
+    "ig": "Ton post essaie de tout dire ? ✦ Un post = une idée. Une promo, des horaires, une nouveauté : 3 posts, pas un seul. 💾 Enregistre et teste la règle. WELLWISH t'aide à publier des contenus clairs · lien en bio. #contenu #communication #entrepreneur #WELLWISH",
+    "fb": "Ton post essaie de tout dire ? ✦ Un post = une idée. Une promo, des horaires, une nouveauté : 3 posts, pas un seul. 💾 Enregistre et teste la règle. WELLWISH t'aide à publier des contenus clairs · wellwish.fr. #contenu #communication #entrepreneur #WELLWISH",
+    "assets": [
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/motion-posts/V2-S01-M1/V2-S01-M1_1080x1920.mp4",
+        "thumbnailOffset": 20668
+      }
+    ],
+    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 21/12 22 h"
+  },
+  {
+    "n": 4,
+    "id": "V2-S05-R1",
+    "dueAt": "2026-12-25T18:00:00+01:00",
+    "type": "reel",
+    "ig": "L'API expliquée avec un serveur de restaurant 🍝 Deux logiciels ne se parlent pas directement : l'API transmet la demande et rapporte la réponse. Quand deux outils sont « connectés », il y a presque toujours une API derrière. 💾 Enregistre pour la prochaine fois qu'on t'en parle. WELLWISH t'aide à faire parler tes outils · lien en bio. #API #digital #entrepreneur #automatisation #WELLWISH",
+    "fb": "L'API expliquée avec un serveur de restaurant 🍝 Deux logiciels ne se parlent pas directement : l'API transmet la demande et rapporte la réponse. Quand deux outils sont « connectés », il y a presque toujours une API derrière. 💾 Enregistre pour la prochaine fois qu'on t'en parle. WELLWISH t'aide à faire parler tes outils · wellwish.fr. #API #digital #entrepreneur #automatisation #WELLWISH",
+    "assets": [
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/reels/V2-S05-R1/V2-S05-R1_1080x1920.mp4",
+        "thumbnailOffset": 44430
+      }
+    ],
+    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 21/12 22 h"
+  },
+  {
+    "n": 5,
+    "id": "V2-S01-C2",
+    "dueAt": "2026-12-26T10:00:00+01:00",
+    "type": "post",
+    "ig": "Les 5 tâches qui mangent le temps d'un dirigeant ⏳ et la piste pour chacune. Glisse 👉 💬 Écris-nous en message pour reprendre du temps. WELLWISH t'aide à automatiser l'essentiel · lien en bio. #dirigeant #organisation #automatisation #WELLWISH",
+    "fb": "Les 5 tâches qui mangent le temps d'un dirigeant ⏳ et la piste pour chacune. Glisse 👉 💬 Écris-nous en message pour reprendre du temps. WELLWISH t'aide à automatiser l'essentiel · wellwish.fr. #dirigeant #organisation #automatisation #WELLWISH",
+    "assets": [
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C2/V2-S01-C2_01.png",
+        "altText": "Les 5 tâches qui mangent le temps d'un dirigeant"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C2/V2-S01-C2_02.png",
+        "altText": "Tâche 1 : ressaisir les mêmes infos"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C2/V2-S01-C2_03.png",
+        "altText": "Tâche 2 : relancer de mémoire"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C2/V2-S01-C2_04.png",
+        "altText": "Tâche 3 : chercher le bon document"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C2/V2-S01-C2_05.png",
+        "altText": "Tâche 4 : jongler avec le planning"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C2/V2-S01-C2_06.png",
+        "altText": "Tâche 5 : répondre aux mêmes questions"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C2/V2-S01-C2_07.png",
+        "altText": "WELLWISH t'aide à reprendre du temps en automatisant l'essentiel"
+      }
+    ],
+    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 21/12 22 h"
+  },
+  {
+    "n": 6,
+    "id": "V2-S01-R3",
+    "dueAt": "2026-12-26T18:00:00+01:00",
+    "type": "reel",
+    "ig": "Un rendez-vous oublié, c'est un créneau vide. ✂️ Tes clients n'oublient pas par manque de respect : rien ne leur rappelle. 3 réflexes : confirmation immédiate, rappel automatique la veille, lien pour annuler ou décaler en un clic. 💬 Écris-nous « RAPPEL » en message pour en parler. WELLWISH t'aide à mettre en place des rappels automatiques · lien en bio. #coiffure #institutdebeaute #rendezvous #automatisation #WELLWISH",
+    "fb": "Un rendez-vous oublié, c'est un créneau vide. ✂️ Tes clients n'oublient pas par manque de respect : rien ne leur rappelle. 3 réflexes : confirmation immédiate, rappel automatique la veille, lien pour annuler ou décaler en un clic. 💬 Écris-nous « RAPPEL » en message pour en parler. WELLWISH t'aide à mettre en place des rappels automatiques · wellwish.fr. #coiffure #institutdebeaute #rendezvous #automatisation #WELLWISH",
+    "assets": [
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/reels/V2-S01-R3/V2-S01-R3_1080x1920.mp4",
+        "thumbnailOffset": 42020
+      }
+    ],
+    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 21/12 22 h"
+  },
+  {
+    "n": 7,
+    "id": "V2-S09-M1",
+    "dueAt": "2026-12-27T10:00:00+01:00",
+    "type": "reel",
+    "ig": "Même info. Bien mieux lue. ⇄ 1 police, 1 message, 1 action. (Exemple fictif.) 🔁 Partage à un ami entrepreneur. WELLWISH t'aide à créer des visuels clairs · lien en bio. #design #reseauxsociaux #contenu #WELLWISH",
+    "fb": "Même info. Bien mieux lue. ⇄ 1 police, 1 message, 1 action. (Exemple fictif.) 🔁 Partage à un ami entrepreneur. WELLWISH t'aide à créer des visuels clairs · wellwish.fr. #design #reseauxsociaux #contenu #WELLWISH",
+    "assets": [
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/motion-posts/V2-S09-M1/V2-S09-M1_1080x1920.mp4",
+        "thumbnailOffset": 24419
+      }
+    ],
+    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 24/12 22 h"
+  },
+  {
+    "n": 8,
+    "id": "V2-S01-R4",
+    "dueAt": "2026-12-27T18:00:00+01:00",
+    "type": "reel",
+    "ig": "« Elle est prête, ma voiture ? » 🚗 Chaque appel de ce type arrête l'atelier. Le vrai problème : l'information reste bloquée dans le garage. La méthode : un SMS automatique à chaque étape (reçu, diagnostic, devis à valider en ligne, prêt). 📞 Compte ces appels demain, et écris-nous. WELLWISH t'aide à informer tes clients automatiquement · lien en bio. #garage #garagiste #mecanique #automatisation #WELLWISH",
+    "fb": "« Elle est prête, ma voiture ? » 🚗 Chaque appel de ce type arrête l'atelier. Le vrai problème : l'information reste bloquée dans le garage. La méthode : un SMS automatique à chaque étape (reçu, diagnostic, devis à valider en ligne, prêt). 📞 Compte ces appels demain, et écris-nous. WELLWISH t'aide à informer tes clients automatiquement · wellwish.fr. #garage #garagiste #mecanique #automatisation #WELLWISH",
+    "assets": [
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/reels/V2-S01-R4/V2-S01-R4_1080x1920.mp4",
+        "thumbnailOffset": 44514
+      }
+    ],
+    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 24/12 22 h"
+  },
+  {
+    "n": 9,
+    "id": "V2-S01-C3",
+    "dueAt": "2026-12-28T12:30:00+01:00",
+    "type": "post",
+    "ig": "10 mots du digital pour ne plus hocher la tête au hasard 📘 Glisse 👉 💾 Enregistre. 💬 Une question sur ton projet ? Écris-nous. WELLWISH t'aide à y voir clair · lien en bio. #digital #lexique #entrepreneur #WELLWISH",
+    "fb": "10 mots du digital pour ne plus hocher la tête au hasard 📘 Glisse 👉 💾 Enregistre. 💬 Une question sur ton projet ? Écris-nous. WELLWISH t'aide à y voir clair · wellwish.fr. #digital #lexique #entrepreneur #WELLWISH",
+    "assets": [
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C3/V2-S01-C3_01.png",
+        "altText": "Le glossaire du digital en 10 mots"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C3/V2-S01-C3_02.png",
+        "altText": "Nom de domaine et hébergement"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C3/V2-S01-C3_03.png",
+        "altText": "Responsive et SEO"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C3/V2-S01-C3_04.png",
+        "altText": "CRM et API"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C3/V2-S01-C3_05.png",
+        "altText": "Automatisation et no-code"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C3/V2-S01-C3_06.png",
+        "altText": "Taux de conversion et cloud"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C3/V2-S01-C3_07.png",
+        "altText": "WELLWISH t'aide à y voir clair dans ton projet digital"
+      }
+    ],
+    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 24/12 22 h"
+  },
+  {
+    "n": 10,
+    "id": "V2-S01-R5",
+    "dueAt": "2026-12-28T18:00:00+01:00",
+    "type": "reel",
+    "ig": "Fuite d'eau à 22 h : est-ce qu'on te trouve ? 🔧 3 réflexes : une fiche Google complète (zone, horaires, urgence), un numéro cliquable partout, des avis récents avec une réponse à chacun. Bonus : une page par service. (Aucune position n'est garantie.) 💾 Enregistre et vérifie ta fiche aujourd'hui. WELLWISH t'aide à être trouvé quand tes clients en ont besoin · lien en bio. #plombier #electricien #artisan #referencementlocal #WELLWISH",
+    "fb": "Fuite d'eau à 22 h : est-ce qu'on te trouve ? 🔧 3 réflexes : une fiche Google complète (zone, horaires, urgence), un numéro cliquable partout, des avis récents avec une réponse à chacun. Bonus : une page par service. (Aucune position n'est garantie.) 💾 Enregistre et vérifie ta fiche aujourd'hui. WELLWISH t'aide à être trouvé quand tes clients en ont besoin · wellwish.fr. #plombier #electricien #artisan #referencementlocal #WELLWISH",
+    "assets": [
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/reels/V2-S01-R5/V2-S01-R5_1080x1920.mp4",
+        "thumbnailOffset": 43557
+      }
+    ],
+    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 24/12 22 h"
+  },
+  {
+    "n": 11,
+    "id": "V2-S01-M3",
+    "dueAt": "2026-12-29T12:30:00+01:00",
+    "type": "reel",
+    "ig": "Ton numéro : cliquable ? 📱 Sur mobile, on appelle en un geste. Copier-coller = abandon. 📲 Vérifie le tien maintenant. WELLWISH t'aide à créer un site qui donne envie de te contacter · lien en bio. #siteinternet #mobile #conversion #WELLWISH",
+    "fb": "Ton numéro : cliquable ? 📱 Sur mobile, on appelle en un geste. Copier-coller = abandon. 📲 Vérifie le tien maintenant. WELLWISH t'aide à créer un site qui donne envie de te contacter · wellwish.fr. #siteinternet #mobile #conversion #WELLWISH",
+    "assets": [
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/motion-posts/V2-S01-M3/V2-S01-M3_1080x1920.mp4",
+        "thumbnailOffset": 17468
+      }
+    ],
+    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 24/12 22 h"
+  },
+  {
+    "n": 12,
+    "id": "V2-S01-R6",
+    "dueAt": "2026-12-29T18:00:00+01:00",
+    "type": "reel",
+    "ig": "L'automatisation expliquée simplement 🚦 Quand ceci se produit → fais cela. Un déclencheur, une action. À automatiser : les tâches répétitives, avec des règles claires, sans jugement. Le reste reste humain. (Exemple d'auto-école illustratif.) 💬 Dis-nous en commentaire laquelle tu ferais en premier. WELLWISH t'aide à automatiser tes tâches répétitives · lien en bio. #automatisation #autoecole #entrepreneur #gaindetemps #WELLWISH",
+    "fb": "L'automatisation expliquée simplement 🚦 Quand ceci se produit → fais cela. Un déclencheur, une action. À automatiser : les tâches répétitives, avec des règles claires, sans jugement. Le reste reste humain. (Exemple d'auto-école illustratif.) 💬 Dis-nous en commentaire laquelle tu ferais en premier. WELLWISH t'aide à automatiser tes tâches répétitives · wellwish.fr. #automatisation #autoecole #entrepreneur #gaindetemps #WELLWISH",
+    "assets": [
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/reels/V2-S01-R6/V2-S01-R6_1080x1920.mp4",
+        "thumbnailOffset": 40909
+      }
+    ],
+    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 24/12 22 h"
+  },
+  {
+    "n": 13,
+    "id": "V2-S01-C4",
+    "dueAt": "2026-12-30T12:30:00+01:00",
+    "type": "post",
+    "ig": "Ta page Contact en 6 points ✅ numéro cliquable, formulaire court, zone d'intervention, horaires, délai de réponse, une preuve. 💾 Enregistre la checklist. WELLWISH t'aide à créer un site qui donne envie de te contacter · lien en bio. #siteinternet #pagecontact #conversion #WELLWISH",
+    "fb": "Ta page Contact en 6 points ✅ numéro cliquable, formulaire court, zone d'intervention, horaires, délai de réponse, une preuve. 💾 Enregistre la checklist. WELLWISH t'aide à créer un site qui donne envie de te contacter · wellwish.fr. #siteinternet #pagecontact #conversion #WELLWISH",
+    "assets": [
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C4/V2-S01-C4_01.png",
+        "altText": "Ta page Contact en 6 points"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C4/V2-S01-C4_02.png",
+        "altText": "Un numéro cliquable, un formulaire court"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C4/V2-S01-C4_03.png",
+        "altText": "Ta zone d'intervention, tes horaires réels"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C4/V2-S01-C4_04.png",
+        "altText": "Un délai de réponse, une preuve"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C4/V2-S01-C4_05.png",
+        "altText": "Ta checklist de la page Contact"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S01-C4/V2-S01-C4_06.png",
+        "altText": "WELLWISH t'aide à créer un site qui donne envie de te contacter"
+      }
+    ],
+    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 27/12 22 h"
+  },
+  {
+    "n": 14,
+    "id": "V2-S01-R7",
+    "dueAt": "2026-12-30T18:00:00+01:00",
+    "type": "reel",
+    "ig": "Les commandes des fêtes sur des post-it… 💐 Téléphone, comptoir, Instagram : quand chaque canal a son carnet, personne n'a la vue d'ensemble. La méthode : un seul endroit (formulaire en ligne, créneau de retrait, acompte, liste du jour). 💬 Écris-nous avant tes prochaines fêtes. WELLWISH t'aide à centraliser tes commandes · lien en bio. #fleuriste #chocolatier #traiteur #commerce #WELLWISH",
+    "fb": "Les commandes des fêtes sur des post-it… 💐 Téléphone, comptoir, Instagram : quand chaque canal a son carnet, personne n'a la vue d'ensemble. La méthode : un seul endroit (formulaire en ligne, créneau de retrait, acompte, liste du jour). 💬 Écris-nous avant tes prochaines fêtes. WELLWISH t'aide à centraliser tes commandes · wellwish.fr. #fleuriste #chocolatier #traiteur #commerce #WELLWISH",
+    "assets": [
+      {
+        "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/reels/V2-S01-R7/V2-S01-R7_1080x1920.mp4",
+        "thumbnailOffset": 40182
+      }
+    ],
+    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 27/12 22 h"
+  }
+]
