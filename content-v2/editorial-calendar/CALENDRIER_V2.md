@@ -4,11 +4,11 @@
 
 Rythme validé le 14/12 : **2 publications par jour** — 12 h 30 en semaine / 10 h le week-end (carrousel ou Motion Post en alternance) et 18 h (Reel) — + 3 stories par semaine (mar 12 h, ven 12 h, dim 20 h) + 2 posts LinkedIn par semaine.
 
-**Répartition par pilier (hors stories)** : WebApps, IA & automatisation 50 (30 %) · Sites, UX & conversion 42 (25 %) · Marketing & contenu 34 (20 %) · SEO & visibilité 25 (15 %) · E-commerce & marques 17 (10 %)
+**Répartition par pilier (hors stories)** : WebApps, IA & automatisation 50 (30 %) · Sites, UX & conversion 42 (25 %) · Marketing & contenu 33 (20 %) · SEO & visibilité 26 (15 %) · E-commerce & marques 17 (10 %)
 
-**Répartition par série (hors stories)** : WELL TIPS 43 · WELL TRANSFORM 31 · WELL LEARN 29 · WELL PROBLEM 25 · WELL INSIGHT 20 · WELL LAB 20
+**Répartition par série (hors stories)** : WELL TIPS 43 · WELL LEARN 32 · WELL TRANSFORM 32 · WELL PROBLEM 21 · WELL INSIGHT 20 · WELL LAB 20
 
-**Secteurs couverts** : BTP, Beauté, Conseil, E-commerce, Formation, Immobilier, Nettoyage, Restauration, Retail, Transport
+**Secteurs couverts** : Artisans, Auto-école, BTP, Beauté, Commerce, Conseil, E-commerce, Formation, Garage, Immobilier, Nettoyage, Restauration, Retail, Transport
 
 ## Mois 1 · Prise de conscience
 
@@ -18,19 +18,19 @@ Rythme validé le 14/12 : **2 publications par jour** — 12 h 30 en semaine / 1
 | V2-S01-R1 | 2026-12-24 18:00 | Reel | WELL PROBLEM | WebApps, IA & automatisation | Restauration | Les réservations perdues pendant le coup de feu | pilote produit |
 | V2-S01-ST2 | 2026-12-25 12:00 | Story | Stories interactives |  |  | Vrai ou faux — « Un beau site suffit pour avoir des clients. » | pilote produit |
 | V2-S01-M1 | 2026-12-25 12:30 | Motion Post | WELL TIPS | Marketing & contenu |  | Un post = une idée | pilote produit |
-| V2-S01-R2 | 2026-12-25 18:00 | Reel | WELL PROBLEM | WebApps, IA & automatisation | BTP | Le chantier qui dérape faute d'information partagée | à produire |
-| V2-S01-C2 | 2026-12-26 10:00 | Carrousel | WELL INSIGHT | WebApps, IA & automatisation |  | Les 5 tâches qui mangent le temps d'un dirigeant | à produire |
-| V2-S01-R3 | 2026-12-26 18:00 | Reel | WELL PROBLEM | WebApps, IA & automatisation | Formation | Les inscriptions gérées par e-mail : le dossier qui manque toujours | à produire |
-| V2-S01-M2 | 2026-12-27 10:00 | Motion Post | WELL TIPS | WebApps, IA & automatisation |  | Note chaque tâche répétée cette semaine | à produire |
-| V2-S01-R4 | 2026-12-27 18:00 | Reel | WELL PROBLEM | WebApps, IA & automatisation | Conseil | Les relances clients faites de mémoire | à produire |
+| V2-S01-R2 | 2026-12-25 18:00 | Reel | WELL LEARN | WebApps, IA & automatisation |  | C'est quoi une API ? (pilote V2-S05-R1 avancé) | pilote produit |
+| V2-S01-C2 | 2026-12-26 10:00 | Carrousel | WELL INSIGHT | WebApps, IA & automatisation |  | Les 5 tâches qui mangent le temps d'un dirigeant | produit — à valider |
+| V2-S01-R3 | 2026-12-26 18:00 | Reel | WELL INSIGHT | WebApps, IA & automatisation | Beauté | Coiffure / institut : pourquoi les clients oublient leur rendez-vous | produit — à valider |
+| V2-S01-M2 | 2026-12-27 10:00 | Motion Post | WELL TRANSFORM | Marketing & contenu |  | Avant/après : le post illisible (pilote V2-S09-M1 avancé) | pilote produit |
+| V2-S01-R4 | 2026-12-27 18:00 | Reel | WELL PROBLEM | WebApps, IA & automatisation | Garage | « Elle est prête, ma voiture ? » : l’info bloquée dans l’atelier | produit — à valider |
 | V2-S01-ST3 | 2026-12-27 20:00 | Story | Stories interactives |  |  | Coulisses — Comment on prépare un Reel pédagogique | pilote produit |
-| V2-S01-C3 | 2026-12-28 12:30 | Carrousel | WELL INSIGHT | Sites, UX & conversion |  | Pourquoi on quitte une page : 6 causes fréquentes | à produire |
-| V2-S01-R5 | 2026-12-28 18:00 | Reel | WELL PROBLEM | Sites, UX & conversion | Restauration | Le menu en PDF illisible sur téléphone | à produire |
+| V2-S01-C3 | 2026-12-28 12:30 | Carrousel | WELL LEARN | Sites, UX & conversion |  | Le glossaire du digital en 10 mots | produit — à valider |
+| V2-S01-R5 | 2026-12-28 18:00 | Reel | WELL TIPS | SEO & visibilité | Artisans | Fuite d'eau à 22 h : 3 réflexes pour être trouvé sur Google | produit — à valider |
 | V2-S01-ST1 | 2026-12-29 12:00 | Story | Stories interactives |  |  | Sondage — Comment prends-tu tes réservations / rendez-vous ? | pilote produit |
-| V2-S01-M3 | 2026-12-29 12:30 | Motion Post | WELL TIPS | Sites, UX & conversion |  | Ton numéro de téléphone doit être cliquable | à produire |
-| V2-S01-R6 | 2026-12-29 18:00 | Reel | WELL PROBLEM | Marketing & contenu | BTP | Le chantier réussi que personne ne voit | à produire |
-| V2-S01-C4 | 2026-12-30 12:30 | Carrousel | WELL TIPS | Sites, UX & conversion |  | Ta page Contact en 6 points | à produire |
-| V2-S01-R7 | 2026-12-30 18:00 | Reel | WELL PROBLEM | SEO & visibilité | Nettoyage | Introuvable sur Google Maps | à produire |
+| V2-S01-M3 | 2026-12-29 12:30 | Motion Post | WELL TIPS | Sites, UX & conversion |  | Ton numéro de téléphone doit être cliquable | produit — à valider |
+| V2-S01-R6 | 2026-12-29 18:00 | Reel | WELL LEARN | WebApps, IA & automatisation | Auto-école | L'automatisation expliquée simplement | produit — à valider |
+| V2-S01-C4 | 2026-12-30 12:30 | Carrousel | WELL TIPS | Sites, UX & conversion |  | Ta page Contact en 6 points | produit — à valider |
+| V2-S01-R7 | 2026-12-30 18:00 | Reel | WELL PROBLEM | WebApps, IA & automatisation | Commerce | Les commandes des fêtes notées sur des post-it | produit — à valider |
 | V2-S02-M1 | 2026-12-31 12:30 | Motion Post | WELL TIPS | SEO & visibilité |  | Tape ton nom sur Google : le test en 30 secondes | à produire |
 | V2-S02-R1 | 2026-12-31 18:00 | Reel | WELL PROBLEM | Sites, UX & conversion | Immobilier | Le site d'agence où l'on ne trouve pas les biens | à produire |
 | V2-S02-ST2 | 2027-01-01 12:00 | Story | Stories interactives |  |  | Quiz — Combien d'étapes pour réserver chez toi ? | à produire |
@@ -88,7 +88,7 @@ Rythme validé le 14/12 : **2 publications par jour** — 12 h 30 en semaine / 1
 | ID | Date | Format | Série | Pilier | Secteur | Sujet | Statut |
 |---|---|---|---|---|---|---|---|
 | V2-S05-C1 | 2027-01-21 12:30 | Carrousel | WELL LEARN | Sites, UX & conversion |  | UX : 5 mots pour parler de ton site | à produire |
-| V2-S05-R1 | 2027-01-21 18:00 | Reel | WELL LEARN | WebApps, IA & automatisation |  | C'est quoi une API ? Expliqué avec un serveur de restaurant | pilote produit |
+| V2-S05-R1 | 2027-01-21 18:00 | Reel | WELL LEARN | Sites, UX & conversion |  | Nom de domaine et hébergement : la différence | à produire |
 | V2-S05-ST2 | 2027-01-22 12:00 | Story | Stories interactives |  |  | Vrai ou faux — « L'IA sait toujours vrai. » | à produire |
 | V2-S05-M1 | 2027-01-22 12:30 | Motion Post | WELL TIPS | Marketing & contenu |  | Un seul appel à l'action par contenu | à produire |
 | V2-S05-R2 | 2027-01-22 18:00 | Reel | WELL LEARN | Marketing & contenu |  | IA et contenus : ce qu'elle fait bien, ce qu'elle fait mal | à produire |
@@ -163,8 +163,8 @@ Rythme validé le 14/12 : **2 publications par jour** — 12 h 30 en semaine / 1
 | V2-S09-C1 | 2027-02-18 12:30 | Carrousel | WELL TRANSFORM | Sites, UX & conversion | Conseil | Avant/après : la page d'accueil d'un cabinet de conseil | à produire |
 | V2-S09-R1 | 2027-02-18 18:00 | Reel | WELL TRANSFORM | WebApps, IA & automatisation | BTP | Avant/après : du devis papier au devis signé en ligne | à produire |
 | V2-S09-ST2 | 2027-02-19 12:00 | Story | WELL TIPS |  |  | Mini-démo — Un formulaire qui remplit une fiche client | à produire |
-| V2-S09-M1 | 2027-02-19 12:30 | Motion Post | WELL TRANSFORM | Marketing & contenu |  | Avant/après : un post illisible devenu clair | pilote produit |
-| V2-S09-R2 | 2027-02-19 18:00 | Reel | WELL LAB | WebApps, IA & automatisation |  | Démo : le formulaire qui crée la fiche client tout seul | pilote produit |
+| V2-S09-M1 | 2027-02-19 12:30 | Motion Post | WELL TRANSFORM | SEO & visibilité | Retail | Avant/après : la fiche Google Maps d’un commerce | à produire |
+| V2-S09-R2 | 2027-02-19 18:00 | Reel | WELL LAB | WebApps, IA & automatisation |  | Démo : le formulaire qui crée la fiche client tout seul | à produire |
 | V2-S09-C2 | 2027-02-20 10:00 | Carrousel | WELL TRANSFORM | WebApps, IA & automatisation |  | Avant/après : la gestion des congés d'une petite équipe | à produire |
 | V2-S09-R3 | 2027-02-20 18:00 | Reel | WELL LAB | WebApps, IA & automatisation | Restauration | Démo : la réservation en ligne, côté restaurateur | à produire |
 | V2-S09-M2 | 2027-02-21 10:00 | Motion Post | WELL TRANSFORM | WebApps, IA & automatisation |  | Avant/après : le tableur devenu application | à produire |

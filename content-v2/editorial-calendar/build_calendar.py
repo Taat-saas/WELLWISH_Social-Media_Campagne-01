@@ -229,7 +229,7 @@ for w in range(1, 13):
         d = START + dt.timedelta(weeks=w - 1, days=day); cid = f'V2-S{w:02d}-{f}{cnt[f]}'
         rows.append({'id': cid, 'date': f'{d.isoformat()} {hh}', 'semaine': w, 'mois': MONTH[m], 'format': FMT[f][0], 'serie': 'WELL ' + s_,
                      'pilier': PIL[p], 'secteur': sec or '', 'titre': title, 'objectif': obj, 'linkedin': '',
-                     'statut': 'pilote produit' if cid in PILOTS else 'à produire'})
+                     'statut': 'pilote produit' if cid in ('V2-S01-C1', 'V2-S01-R1', 'V2-S01-M1') else 'à produire'})
 assert all(not v for m in newq for v in newq[m].values()), 'sujets non placés'
 for i, (w, t, title) in enumerate(STORIES):
     k = i % 3; day, hh = STORY_SLOT[k]; d = START + dt.timedelta(weeks=w - 1, days=day)
@@ -238,6 +238,29 @@ for i, (w, t, title) in enumerate(STORIES):
                  'pilier': '', 'secteur': '', 'titre': f'{t} — {title}', 'objectif': "Interaction et écoute de l'audience", 'linkedin': '',
                  'statut': 'pilote produit' if w == 1 else 'à produire'})
 # Déclinaisons LinkedIn : chaque carrousel (PDF, mardi 8 h 30) + un Reel par semaine en post texte + vidéo (jeudi 8 h 30)
+
+# Semaine 1 retravaillée le 18/12 à la demande de Filipe : séries variées, un métier différent par Reel, appel à contacter WELLWISH partout.
+# Les pilotes LEARN (API) et TRANSFORM (avant/après) sont avancés en semaine 1 ; leurs créneaux d'origine (S05, S09) reçoivent un nouveau sujet.
+W1 = {
+ 'V2-S01-R2': ('WELL LEARN', 'A', '', "C'est quoi une API ? (pilote V2-S05-R1 avancé)", 'pilote produit'),
+ 'V2-S01-R3': ('WELL INSIGHT', 'A', 'Beauté', 'Coiffure / institut : pourquoi les clients oublient leur rendez-vous', 'produit — à valider'),
+ 'V2-S01-R4': ('WELL PROBLEM', 'A', 'Garage', '« Elle est prête, ma voiture ? » : l’info bloquée dans l’atelier', 'produit — à valider'),
+ 'V2-S01-R5': ('WELL TIPS', 'R', 'Artisans', "Fuite d'eau à 22 h : 3 réflexes pour être trouvé sur Google", 'produit — à valider'),
+ 'V2-S01-R6': ('WELL LEARN', 'A', 'Auto-école', "L'automatisation expliquée simplement", 'produit — à valider'),
+ 'V2-S01-R7': ('WELL PROBLEM', 'A', 'Commerce', 'Les commandes des fêtes notées sur des post-it', 'produit — à valider'),
+ 'V2-S01-C2': ('WELL INSIGHT', 'A', '', "Les 5 tâches qui mangent le temps d'un dirigeant", 'produit — à valider'),
+ 'V2-S01-C3': ('WELL LEARN', 'S', '', 'Le glossaire du digital en 10 mots', 'produit — à valider'),
+ 'V2-S01-C4': ('WELL TIPS', 'S', '', 'Ta page Contact en 6 points', 'produit — à valider'),
+ 'V2-S01-M2': ('WELL TRANSFORM', 'M', '', 'Avant/après : le post illisible (pilote V2-S09-M1 avancé)', 'pilote produit'),
+ 'V2-S01-M3': ('WELL TIPS', 'S', '', 'Ton numéro de téléphone doit être cliquable', 'produit — à valider'),
+ 'V2-S05-R1': ('WELL LEARN', 'S', '', "Nom de domaine et hébergement : la différence", 'à produire'),
+ 'V2-S09-M1': ('WELL TRANSFORM', 'R', 'Retail', 'Avant/après : la fiche Google Maps d’un commerce', 'à produire'),
+}
+for r in rows:
+    if r['id'] in W1:
+        se, p, sec, ti, st = W1[r['id']]
+        r.update(serie=se, pilier=PIL[p], secteur=sec, titre=ti, statut=st)
+
 for r in rows:  # 2 posts LinkedIn par semaine : le 1er carrousel (PDF) et le 2e Reel de la semaine
     if r['id'].endswith('-C1'): r['linkedin'] = 'Carrousel PDF · mardi suivant 8 h 30'
     if r['id'].endswith('-R2'): r['linkedin'] = 'Post vidéo + texte vouvoyé · jeudi 8 h 30'

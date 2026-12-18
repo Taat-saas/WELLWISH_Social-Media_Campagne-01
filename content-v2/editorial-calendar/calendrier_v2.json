@@ -61,13 +61,13 @@
   "semaine": 1,
   "mois": "Mois 1 · Prise de conscience",
   "format": "Reel",
-  "serie": "WELL PROBLEM",
+  "serie": "WELL LEARN",
   "pilier": "WebApps, IA & automatisation",
-  "secteur": "BTP",
-  "titre": "Le chantier qui dérape faute d'information partagée",
+  "secteur": "",
+  "titre": "C'est quoi une API ? (pilote V2-S05-R1 avancé)",
   "objectif": "Comprendre ce que coûte une info dispersée entre bureau et chantier",
   "linkedin": "Post vidéo + texte vouvoyé · jeudi 8 h 30",
-  "statut": "à produire"
+  "statut": "pilote produit"
  },
  {
   "id": "V2-S01-C2",
@@ -81,7 +81,7 @@
   "titre": "Les 5 tâches qui mangent le temps d'un dirigeant",
   "objectif": "Comprendre les causes pour mieux décider",
   "linkedin": "",
-  "statut": "à produire"
+  "statut": "produit — à valider"
  },
  {
   "id": "V2-S01-R3",
@@ -89,13 +89,13 @@
   "semaine": 1,
   "mois": "Mois 1 · Prise de conscience",
   "format": "Reel",
-  "serie": "WELL PROBLEM",
+  "serie": "WELL INSIGHT",
   "pilier": "WebApps, IA & automatisation",
-  "secteur": "Formation",
-  "titre": "Les inscriptions gérées par e-mail : le dossier qui manque toujours",
+  "secteur": "Beauté",
+  "titre": "Coiffure / institut : pourquoi les clients oublient leur rendez-vous",
   "objectif": "Identifier le problème, ses conséquences et son mécanisme",
   "linkedin": "",
-  "statut": "à produire"
+  "statut": "produit — à valider"
  },
  {
   "id": "V2-S01-M2",
@@ -103,13 +103,13 @@
   "semaine": 1,
   "mois": "Mois 1 · Prise de conscience",
   "format": "Motion Post",
-  "serie": "WELL TIPS",
-  "pilier": "WebApps, IA & automatisation",
+  "serie": "WELL TRANSFORM",
+  "pilier": "Marketing & contenu",
   "secteur": "",
-  "titre": "Note chaque tâche répétée cette semaine",
+  "titre": "Avant/après : le post illisible (pilote V2-S09-M1 avancé)",
   "objectif": "Appliquer le conseil immédiatement",
   "linkedin": "",
-  "statut": "à produire"
+  "statut": "pilote produit"
  },
  {
   "id": "V2-S01-R4",
@@ -119,11 +119,11 @@
   "format": "Reel",
   "serie": "WELL PROBLEM",
   "pilier": "WebApps, IA & automatisation",
-  "secteur": "Conseil",
-  "titre": "Les relances clients faites de mémoire",
+  "secteur": "Garage",
+  "titre": "« Elle est prête, ma voiture ? » : l’info bloquée dans l’atelier",
   "objectif": "Identifier le problème, ses conséquences et son mécanisme",
   "linkedin": "",
-  "statut": "à produire"
+  "statut": "produit — à valider"
  },
  {
   "id": "V2-S01-ST3",
@@ -145,13 +145,13 @@
   "semaine": 1,
   "mois": "Mois 1 · Prise de conscience",
   "format": "Carrousel",
-  "serie": "WELL INSIGHT",
+  "serie": "WELL LEARN",
   "pilier": "Sites, UX & conversion",
   "secteur": "",
-  "titre": "Pourquoi on quitte une page : 6 causes fréquentes",
+  "titre": "Le glossaire du digital en 10 mots",
   "objectif": "Comprendre les causes pour mieux décider",
   "linkedin": "",
-  "statut": "à produire"
+  "statut": "produit — à valider"
  },
  {
   "id": "V2-S01-R5",
@@ -159,13 +159,13 @@
   "semaine": 1,
   "mois": "Mois 1 · Prise de conscience",
   "format": "Reel",
-  "serie": "WELL PROBLEM",
-  "pilier": "Sites, UX & conversion",
-  "secteur": "Restauration",
-  "titre": "Le menu en PDF illisible sur téléphone",
+  "serie": "WELL TIPS",
+  "pilier": "SEO & visibilité",
+  "secteur": "Artisans",
+  "titre": "Fuite d'eau à 22 h : 3 réflexes pour être trouvé sur Google",
   "objectif": "Identifier le problème, ses conséquences et son mécanisme",
   "linkedin": "",
-  "statut": "à produire"
+  "statut": "produit — à valider"
  },
  {
   "id": "V2-S01-ST1",
@@ -193,7 +193,7 @@
   "titre": "Ton numéro de téléphone doit être cliquable",
   "objectif": "Appliquer le conseil immédiatement",
   "linkedin": "",
-  "statut": "à produire"
+  "statut": "produit — à valider"
  },
  {
   "id": "V2-S01-R6",
@@ -201,13 +201,13 @@
   "semaine": 1,
   "mois": "Mois 1 · Prise de conscience",
   "format": "Reel",
-  "serie": "WELL PROBLEM",
-  "pilier": "Marketing & contenu",
-  "secteur": "BTP",
-  "titre": "Le chantier réussi que personne ne voit",
+  "serie": "WELL LEARN",
+  "pilier": "WebApps, IA & automatisation",
+  "secteur": "Auto-école",
+  "titre": "L'automatisation expliquée simplement",
   "objectif": "Identifier le problème, ses conséquences et son mécanisme",
   "linkedin": "",
-  "statut": "à produire"
+  "statut": "produit — à valider"
  },
  {
   "id": "V2-S01-C4",
@@ -221,7 +221,7 @@
   "titre": "Ta page Contact en 6 points",
   "objectif": "Appliquer le conseil immédiatement",
   "linkedin": "",
-  "statut": "à produire"
+  "statut": "produit — à valider"
  },
  {
   "id": "V2-S01-R7",
@@ -230,12 +230,12 @@
   "mois": "Mois 1 · Prise de conscience",
   "format": "Reel",
   "serie": "WELL PROBLEM",
-  "pilier": "SEO & visibilité",
-  "secteur": "Nettoyage",
-  "titre": "Introuvable sur Google Maps",
+  "pilier": "WebApps, IA & automatisation",
+  "secteur": "Commerce",
+  "titre": "Les commandes des fêtes notées sur des post-it",
   "objectif": "Identifier le problème, ses conséquences et son mécanisme",
   "linkedin": "",
-  "statut": "à produire"
+  "statut": "produit — à valider"
  },
  {
   "id": "V2-S02-M1",
@@ -972,12 +972,12 @@
   "mois": "Mois 2 · Méthodes",
   "format": "Reel",
   "serie": "WELL LEARN",
-  "pilier": "WebApps, IA & automatisation",
+  "pilier": "Sites, UX & conversion",
   "secteur": "",
-  "titre": "C'est quoi une API ? Expliqué avec un serveur de restaurant",
+  "titre": "Nom de domaine et hébergement : la différence",
   "objectif": "Comprendre ce qu'est une API",
   "linkedin": "",
-  "statut": "pilote produit"
+  "statut": "à produire"
  },
  {
   "id": "V2-S05-ST2",
@@ -1952,12 +1952,12 @@
   "mois": "Mois 3 · Démonstrations",
   "format": "Motion Post",
   "serie": "WELL TRANSFORM",
-  "pilier": "Marketing & contenu",
-  "secteur": "",
-  "titre": "Avant/après : un post illisible devenu clair",
+  "pilier": "SEO & visibilité",
+  "secteur": "Retail",
+  "titre": "Avant/après : la fiche Google Maps d’un commerce",
   "objectif": "Appliquer hiérarchie et message unique",
   "linkedin": "",
-  "statut": "pilote produit"
+  "statut": "à produire"
  },
  {
   "id": "V2-S09-R2",
@@ -1971,7 +1971,7 @@
   "titre": "Démo : le formulaire qui crée la fiche client tout seul",
   "objectif": "Voir une automatisation de bout en bout (prototype)",
   "linkedin": "Post vidéo + texte vouvoyé · jeudi 8 h 30",
-  "statut": "pilote produit"
+  "statut": "à produire"
  },
  {
   "id": "V2-S09-C2",
