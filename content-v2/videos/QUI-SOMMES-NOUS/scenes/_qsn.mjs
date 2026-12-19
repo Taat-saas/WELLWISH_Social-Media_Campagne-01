@@ -72,11 +72,20 @@ export const html = (f) => { const F = FMT[f], wide = F.w > F.h, tall = F.h > 15
     <div style="font:800 ${Math.round(70 * K)}px/1.12 Bricolage;letter-spacing:-.02em;max-width:1200px">${['Un digital', '<span class="gt">accessible,</span>', '<span class="gt">intelligent</span>', 'et <span class="gt">performant</span>'].map((x, i) => `<span style="display:inline-block;margin:0 10px;${fx('wordUp', [T('digital', 2), T('accessible'), T('intelligent'), T('performant')][i], .5, 'out')}">${x}</span>`).join(' ')}</div>
     <div style="font:600 ${Math.round(36 * K)}px Geist;color:#B9C2E8;${fx('fadeUp', T('performant') + .3)}">au service des ambitions de chaque entreprise</div></div>`);
   // 9 · Signature
-  const s9 = scene(T('WELLWISH', 2) - .25, END + 3, `<div class="box" style="bottom:${wide ? 120 : 160}px">${logo(tall ? 150 : 120, T('WELLWISH', 2) - .2)}
+  const s9 = scene(T('WELLWISH', 2) - .25, T('tête') - .3, `<div class="box" style="bottom:${wide ? 120 : 160}px">${logo(tall ? 150 : 120, T('WELLWISH', 2) - .2)}
     <div style="font:700 ${Math.round(44 * K)}px/1.2 Geist;max-width:1000px;${fx('fadeUp', T('partenaire'))}">Votre partenaire de confiance pour renforcer votre visibilité, accélérer votre croissance et <span class="gt">bâtir votre avenir digital</span></div>
     <span style="display:inline-block;background:${G(BRAND)};color:#fff;font:800 ${Math.round(60 * K)}px Bricolage;padding:24px 56px;border-radius:999px;box-shadow:0 20px 60px #7C3AED55;${fx('popIn', T('bâtir'), .5)}">wellwish.fr</span></div>`);
+  // 10 · Appel à l'action
+  const CT = T('tête') - .75;
+  const s10 = scene(CT, END + 3, `<div class="box"><div class="eyebrow" style="${fx('fadeUp', CT + .1)}">Et maintenant ?</div>
+    <div style="font:800 ${Math.round(84 * K)}px/1.05 Bricolage;letter-spacing:-.03em;max-width:1100px;${fx('fadeUp', CT + .15)}">Un projet digital <span class="gt">en&nbsp;tête&nbsp;?</span></div>
+    <span style="display:inline-flex;align-items:center;gap:18px;background:${G(BRAND)};color:#fff;font:800 ${Math.round(52 * K)}px Bricolage;padding:26px 54px;border-radius:999px;box-shadow:0 20px 60px #7C3AED66;${fx('popIn', T('Contactez-nous') - .05, .5)}">Contactez-nous <b style="font-size:1.1em">→</b></span>
+    <div style="font:700 ${Math.round(46 * K)}px Geist;color:#fff;${fx('fadeUp', T('site', 1) - .3)}">depuis notre site · <span class="gt">wellwish.fr</span></div></div>`);
+  // Logo permanent en haut à droite
+  const LG = { '916': [40, 64, 50], '45': [36, 36, 42], '169': [48, 40, 46] }[f];
+  const badge = `<img src="../assets_v2/logo_gradient_mot_blanc.svg" style="position:absolute;right:${LG[0]}px;top:${LG[1]}px;height:${LG[2]}px;opacity:.92;z-index:50;filter:drop-shadow(0 4px 14px #0008)"/>`;
   const caps = captions(autoCaps(W, { skipUntil: 0, until: T('WELLWISH', 2) - .2, max: wide ? 60 : 44 }));
-  return page(F, `${s1}${s2}${s3}${s4}${s5}${s6}${s7}${s8}${s9}${caps}`);
+  return page(F, `${s1}${s2}${s3}${s4}${s5}${s6}${s7}${s8}${s9}${s10}${caps}${badge}`);
 };
 export const PHONE = (f) => FMT[f].phone;
 const NAMES = [['d_ww', 'wellwish.fr'], ['d_iz', 'inzo-immo.com'], ['d_sw', 'Soundswealth'], ['d_wk', 'WELLKITCH']];
