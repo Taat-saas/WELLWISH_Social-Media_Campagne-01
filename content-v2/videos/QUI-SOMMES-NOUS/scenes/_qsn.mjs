@@ -6,8 +6,8 @@ const FMT = {
   '45': { w: 1080, h: 1350, top: 110, capTop: 1110, capH: 200, capF: 42, phone: { x: 352, y: 300, w: 376, h: 680 } },
   '169': { w: 1920, h: 1080, top: 80, capTop: 900, capH: 150, capF: 40, phone: { x: 1180, y: 110, w: 410, h: 742 } },
 };
-export const CLIPS = [['cg_D', T('Notre expertise') - .2, T('plateformes') - .1], ['cg_F', T('plateformes') - .1, T('boutiques') - .1],
-  ['wk_P', T('boutiques') - .1, T('identités') - .1], ['wk_H', T('identités') - .1, T('entreprises', 3) - .1], ['wk_IGC', T('entreprises', 3) - .1, T('Des réalisations') - .1]];
+export const CLIPS = [['tn', T('Notre expertise') - .2, T('plateformes') - .1], ['iz', T('plateformes') - .1, T('boutiques') - .1],
+  ['sw', T('boutiques') - .1, T('identités') - .1], ['wk_H', T('identités') - .1, T('entreprises', 3) - .1], ['cg_D', T('entreprises', 3) - .1, T('Des réalisations') - .1]];
 export const meta = (f) => ({ id: 'QSN-' + f, voice: 'voice/QSN.mp3', total: +(END + 2.2).toFixed(2), music: '../mus/brand.mp3', musicOff: 10, cover: 3, size: [FMT[f].w, FMT[f].h],
   sfx: [['riser', .02, .35], ['impact', T('moteur'), .45], ['whoosh', T('Pourtant') - .1, .4], ['notif', T('visibilité'), .35], ['notif', T('outils'), .35], ['notif', T('processus'), .35],
     ['impact', T('WELLWISH') + .1, .55], ['whoosh', T('De la') - .1, .45], ['button', T('réflexion'), .3], ['button', T('web'), .3], ['button', T('applications'), .3], ['button', T('automatisation'), .3], ['button', T('branding'), .3], ['button', T('e-commerce'), .3],
@@ -52,20 +52,17 @@ export const html = (f) => { const F = FMT[f], wide = F.w > F.h, tall = F.h > 15
   const s4 = scene(T('Parce que') - .2, T('Notre expertise') - .25, `<div class="box"><div style="font:800 ${Math.round(56 * K)}px/1.12 Bricolage;letter-spacing:-.02em;${fx('fadeUp', T('Parce que'))}">Chaque entreprise est différente.<br><span class="gt" style="${fx('fadeIn', T('chaque', 2), .4, 'ease-out')}">Chaque stratégie doit l'être aussi.</span></div>
     ${flexWrap(ST.map(st).join(''), wide ? 5 : 1, tall ? 18 : 12)}</div>`);
   // 5 · Réalisations (écrans réels incrustés dans le téléphone)
-  const P = F.phone, labels = [['⚙️ Application développée · Cargio', CLIPS[0][1], CLIPS[0][2]], ['🚀 Plateforme déployée · Cargio', CLIPS[1][1], CLIPS[1][2]], ['🛍️ Boutique créée · WELLKITCH', CLIPS[2][1], CLIPS[2][2]], ['🎨 Identité de marque · WELLKITCH', CLIPS[3][1], CLIPS[3][2]], ['🤝 Entreprises accompagnées', CLIPS[4][1], CLIPS[4][2]]];
+  const P = F.phone, labels = [['📊 Application développée · Tracknprofit', CLIPS[0][1], CLIPS[0][2]], ['🏠 Plateforme déployée · inzo', CLIPS[1][1], CLIPS[1][2]], ['🎧 Boutique créée · Soundswealth', CLIPS[2][1], CLIPS[2][2]], ['🎨 Identité de marque · WELLKITCH', CLIPS[3][1], CLIPS[3][2]], ['🚢 Application métier · Cargio', CLIPS[4][1], CLIPS[4][2]]];
   const lab = labels.map(([txt, t0, t1]) => scene(t0, t1, `<div style="position:absolute;${wide ? `left:150px;top:560px;width:860px` : `left:0;right:0;top:${P.y + P.h + 40}px`};text-align:${wide ? 'left' : 'center'}"><span style="display:inline-block;background:#fff;color:#12152B;border-radius:999px;padding:16px 30px;font:800 ${Math.round(34 * K)}px Geist;box-shadow:6px 6px 0 ${BLUE};${fx('popIn', t0 + .05)}">${txt}</span></div>`)).join('');
   const s5 = scene(T('Notre expertise') - .25, CLIPS[4][2] + .05, `<div style="position:absolute;${wide ? 'left:150px;top:260px;width:900px;text-align:left' : `left:60px;right:60px;top:${f === '45' ? 120 : 260}px;text-align:center`}">
       <div class="eyebrow" style="${fx('fadeUp', T('Notre expertise'))}">Nos réalisations</div><div style="margin-top:16px;font:800 ${Math.round((wide ? 68 : 56) * K)}px/1.08 Bricolage;letter-spacing:-.02em;${fx('fadeUp', T('expertise'))}">Une expertise qui s'appuie sur une <span class="gt">expérience concrète</span></div></div>
     <div style="position:absolute;left:${P.x - 14}px;top:${P.y - 14}px;width:${P.w + 28}px;height:${P.h + 28}px;border-radius:${Math.round(P.w * .13)}px;background:#05071A;border:3px solid #3A4170;box-shadow:0 40px 90px #000a,0 0 0 10px ${BLUE}22;${fx('zoomIn', T('Notre expertise') - .2, .45)}"></div>${lab}`);
-  // 6 · Marques développées et accompagnées
-  const brand = (inner, t) => `<div class="card" style="display:grid;place-items:center;min-height:${tall ? 150 : 120}px;${fx('popIn', t)}">${inner}</div>`;
-  const BR = [`<span style="display:inline-flex;align-items:center;gap:14px"><b style="width:56px;height:56px;border-radius:16px;background:#3F9E63;display:grid;place-items:center;font-size:32px">🚢</b><b style="font:800 46px Bricolage">Cargio</b></span>`,
-    `<span style="background:#FCF6EF;border-radius:999px;padding:10px 24px"><img src="_wk_logo.png" style="height:40px;display:block"/></span>`,
-    `<b style="font:800 50px Bricolage;letter-spacing:.06em">inzo</b>`, `<b style="font:800 44px Bricolage">Track<span style="color:#22D3EE">n</span>profit</b>`,
-    `<b style="font:800 40px Bricolage;letter-spacing:.08em">SOUNDSWEALTH</b>`, `<b style="font:700 36px Geist;color:#B9C2E8">et vos projets…</b>`];
-  const s6 = scene(T('Des réalisations') - .1, T('Notre objectif') - .2, `<div class="box"><div class="eyebrow" style="${fx('fadeUp', T('Des réalisations'))}">Marques et produits développés et accompagnés</div>
-    <div style="font:800 ${Math.round(54 * K)}px/1.12 Bricolage;letter-spacing:-.02em;max-width:1100px;${fx('fadeUp', T('témoignent'))}">Transformer des ambitions en <span class="gt">solutions concrètes</span></div>
-    ${flexWrap(BR.map((x, i) => brand(x, T('capacité') + i * .22)).join(''), wide ? 3 : 2, 18)}</div>`);
+  // 6 · Mosaïque des sites réalisés (captures réelles incrustées en post-production)
+  const TL = TILES(f), S6A = T('Des réalisations') - .1;
+  const tile = ([id, x, y, w, h, name], i) => `<div style="position:absolute;left:${x - 8}px;top:${y - 8}px;width:${w + 16}px;height:${h + 16}px;border-radius:${Math.round(w * .04) + 6}px;background:#05071A;border:2px solid #3A4170;box-shadow:0 30px 70px #000a;${fx('zoomIn', S6A + i * .18, .4)}"></div>
+    <div style="position:absolute;left:${x}px;top:${y + h + 18}px;width:${w}px;text-align:center;font:700 ${Math.round(28 * K)}px Geist;color:#DCE2FF;${fx('fadeUp', S6A + .3 + i * .18)}">${name}</div>`;
+  const s6 = scene(S6A, T('Notre objectif') - .2, `<div style="position:absolute;left:60px;right:60px;top:${f === '916' ? 300 : f === '45' ? 110 : 140}px;text-align:center"><div class="eyebrow" style="${fx('fadeUp', S6A + .1)}">Sites et plateformes réalisés</div>
+    <div style="margin-top:16px;font:800 ${Math.round(54 * K)}px/1.12 Bricolage;letter-spacing:-.02em;${fx('fadeUp', T('témoignent'))}">Transformer des ambitions en <span class="gt">solutions concrètes</span></div></div>${TL.map(tile).join('')}`);
   // 7 · Impact mesurable (sans chiffres inventés : ce que nous mesurons)
   const kp = (ic, t1, t2, t) => `<div class="card" style="text-align:center;${fx('popIn', t)}"><div style="font-size:${tall ? 64 : 52}px">${ic}</div><b style="display:block;font:800 ${Math.round(42 * K)}px Bricolage;margin-top:8px">${t1} <span style="color:${GREEN}">↗</span></b><p style="font:500 ${Math.round(26 * K)}px/1.3 Geist;color:#B9C2E8;margin-top:6px">${t2}</p></div>`;
   const s7 = scene(T('Notre objectif') - .2, T('Nous croyons') - .2, `<div class="box"><div class="eyebrow" style="${fx('fadeUp', T('Notre objectif'))}">Notre objectif</div><div style="font:800 ${Math.round(60 * K)}px/1.1 Bricolage;letter-spacing:-.02em;max-width:1100px;${fx('fadeUp', T('au-delà'))}">Aller <span class="gt">au-delà de la technologie</span></div>
@@ -82,3 +79,8 @@ export const html = (f) => { const F = FMT[f], wide = F.w > F.h, tall = F.h > 15
   return page(F, `${s1}${s2}${s3}${s4}${s5}${s6}${s7}${s8}${s9}${caps}`);
 };
 export const PHONE = (f) => FMT[f].phone;
+const NAMES = [['d_ww', 'wellwish.fr'], ['d_iz', 'inzo-immo.com'], ['d_sw', 'Soundswealth'], ['d_wk', 'WELLKITCH']];
+const GRID = { '916': [[70, 620], [560, 620], [70, 1000], [560, 1000]], '45': [[125, 380], [555, 380], [125, 700], [555, 700]], '169': [[115, 440], [545, 440], [975, 440], [1405, 440]] };
+const TW = { '916': 450, '45': 400, '169': 400 };
+export function TILES(f) { const w = TW[f], h = Math.round(w / 1.654 / 2) * 2; return NAMES.map(([id, n], i) => [id, GRID[f][i][0], GRID[f][i][1], w, h, n]); }
+export const S6 = () => [T('Des réalisations') - .1, T('Notre objectif') - .2];
