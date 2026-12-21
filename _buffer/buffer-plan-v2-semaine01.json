@@ -36,7 +36,11 @@
         "altText": "WELLWISH t'aide à construire un site qui travaille pour toi"
       }
     ],
-    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 21/12 22 h"
+    "statut": "programmé le 21/12 (rappel 22 h)",
+    "buffer": {
+      "ig": "6b29939c715798936f7911b1",
+      "fb": "6b29939d365ff227253c8c5c"
+    }
   },
   {
     "n": 2,
@@ -51,7 +55,11 @@
         "thumbnailOffset": 50425
       }
     ],
-    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 21/12 22 h"
+    "statut": "programmé le 21/12 (rappel 22 h)",
+    "buffer": {
+      "ig": "6b29939eea0c81de37546d4c",
+      "fb": "6b29939ebbee64b4564a7de7"
+    }
   },
   {
     "n": 3,
@@ -66,7 +74,11 @@
         "thumbnailOffset": 20668
       }
     ],
-    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 21/12 22 h"
+    "statut": "programmé le 21/12 (rappel 22 h)",
+    "buffer": {
+      "ig": "6b29939fea0c81de37546d92",
+      "fb": "6b29939fbbee64b4564a7df1"
+    }
   },
   {
     "n": 4,
@@ -81,7 +93,11 @@
         "thumbnailOffset": 44430
       }
     ],
-    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 21/12 22 h"
+    "statut": "programmé le 21/12 (rappel 22 h)",
+    "buffer": {
+      "ig": "6b2993c0715798936f791c2d",
+      "fb": "6b2993c0bbee64b4564a9089"
+    }
   },
   {
     "n": 5,
@@ -120,7 +136,11 @@
         "altText": "WELLWISH t'aide à reprendre du temps en automatisant l'essentiel"
       }
     ],
-    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 21/12 22 h"
+    "statut": "programmé le 21/12 (rappel 22 h)",
+    "buffer": {
+      "ig": "6b2993c1ea0c81de375478c7",
+      "fb": "6b2993c1d1fda78298b8bc03"
+    }
   },
   {
     "n": 6,
@@ -135,7 +155,11 @@
         "thumbnailOffset": 42020
       }
     ],
-    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 21/12 22 h"
+    "statut": "programmé le 21/12 (rappel 22 h)",
+    "buffer": {
+      "ig": "6b2993c2ea0c81de37547e2d",
+      "fb": "6b2993c3bbee64b4564a90a4"
+    }
   },
   {
     "n": 7,
