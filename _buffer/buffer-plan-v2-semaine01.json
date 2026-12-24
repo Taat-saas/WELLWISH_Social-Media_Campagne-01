@@ -36,7 +36,7 @@
         "altText": "WELLWISH t'aide à construire un site qui travaille pour toi"
       }
     ],
-    "statut": "programmé le 21/12 (rappel 22 h)",
+    "statut": "publié le 24/12",
     "buffer": {
       "ig": "6b29939c715798936f7911b1",
       "fb": "6b29939d365ff227253c8c5c"
@@ -55,7 +55,7 @@
         "thumbnailOffset": 50425
       }
     ],
-    "statut": "programmé le 21/12 (rappel 22 h)",
+    "statut": "publié le 24/12",
     "buffer": {
       "ig": "6b29939eea0c81de37546d4c",
       "fb": "6b29939ebbee64b4564a7de7"
@@ -174,7 +174,11 @@
         "thumbnailOffset": 24419
       }
     ],
-    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 24/12 22 h"
+    "statut": "programmé le 24/12 (rappel 22 h)",
+    "buffer": {
+      "ig": "6b2d9db17d6a8c0c229b8584",
+      "fb": "6b2d9db29b795f9a8dcd5281"
+    }
   },
   {
     "n": 8,
@@ -189,7 +193,11 @@
         "thumbnailOffset": 44514
       }
     ],
-    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 24/12 22 h"
+    "statut": "programmé le 24/12 (rappel 22 h)",
+    "buffer": {
+      "ig": "6b2d9db2bc1a406ff0c9cac7",
+      "fb": "6b2d9db3855b530631149033"
+    }
   },
   {
     "n": 9,
@@ -228,7 +236,11 @@
         "altText": "WELLWISH t'aide à y voir clair dans ton projet digital"
       }
     ],
-    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 24/12 22 h"
+    "statut": "programmé le 24/12 (rappel 22 h)",
+    "buffer": {
+      "ig": "6b2d9db39b795f9a8dcd5282",
+      "fb": "6b2d9db4799bc4be8f4387e7"
+    }
   },
   {
     "n": 10,
@@ -243,7 +255,11 @@
         "thumbnailOffset": 43557
       }
     ],
-    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 24/12 22 h"
+    "statut": "programmé le 24/12 (rappel 22 h)",
+    "buffer": {
+      "ig": "6b2d9dcd17c09749fe2566b4",
+      "fb": "6b2d9dcebc1a406ff0c9cf96"
+    }
   },
   {
     "n": 11,
@@ -258,7 +274,11 @@
         "thumbnailOffset": 17468
       }
     ],
-    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 24/12 22 h"
+    "statut": "programmé le 24/12 (rappel 22 h)",
+    "buffer": {
+      "ig": "6b2d9dce17c09749fe2566cd",
+      "fb": "6b2d9dcf7d6a8c0c229b87d2"
+    }
   },
   {
     "n": 12,
@@ -273,7 +293,11 @@
         "thumbnailOffset": 40909
       }
     ],
-    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 24/12 22 h"
+    "statut": "programmé le 24/12 (rappel 22 h)",
+    "buffer": {
+      "ig": "6b2d9dcf855b530631149336",
+      "fb": "6b2d9dd0799bc4be8f4392e5"
+    }
   },
   {
     "n": 13,
