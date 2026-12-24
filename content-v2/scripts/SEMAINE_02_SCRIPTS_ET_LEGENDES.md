@@ -1,10 +1,10 @@
-# V2 · Semaine 2 (31/12/2026 → 06/01/2027) — scripts et légendes — À VALIDER
+# V2 · Semaine 2 (31/12/2026 → 06/01/2027) — scripts et légendes — VALIDÉ PAR FILIPE LE 24/12
 
 Angle de la semaine : **« 2027, on repart sur de bonnes bases »**. Contenus faciles à appliquer soi-même (petits bilans, réflexes simples). Un métier différent par Reel, appel à contacter WELLWISH à la fin de chaque contenu. Tutoiement sur Instagram/Facebook, vouvoiement sur LinkedIn. Aucun prix, aucun chiffre inventé ; les exemples d'écran sont marqués « exemple illustratif ».
 
 **Ajustements validés par Filipe le 24/12** : V2-S02-R3 (boutique sans vitrine) remplacé par le Reel produit **Tracknprofit** ; V2-S02-R7 (annonces immobilières) remplacé par le Reel produit **inzo** ; vidéo « Qui sommes-nous ? » 37 s en 4:5 sur **LinkedIn le 01/01**.
 
-**Ajustement proposé** : V2-S02-R5 passe de « Beauté » à « Cabinet / profession libérale », pour ne pas avoir deux Reels beauté dans la semaine (R2 l'est déjà).
+**Ajustement validé le 24/12** : V2-S02-R5 passe de « Beauté » à « Cabinet / profession libérale », pour ne pas avoir deux Reels beauté dans la semaine (R2 l'est déjà).
 
 | Date | 12 h 30 (10 h le week-end) | 18 h |
 |---|---|---|
@@ -38,7 +38,7 @@ LinkedIn : 01/01 vidéo « Qui sommes-nous ? » (37 s, 4:5).
 **Instagram** : Les bons de livraison papier qui se perdent 🚚 Tant que la preuve reste sur papier, elle voyage avec le camion. La méthode : signature et photo sur le téléphone du chauffeur, bon reçu au bureau tout de suite, client prévenu automatiquement. 💬 Écris-nous « LIVRAISON » en message. WELLWISH t'aide à numériser tes bons de livraison · lien en bio. #transport #logistique #transporteur #digitalisation #WELLWISH
 **Facebook** : même texte, « lien en bio » → « wellwish.fr ».
 
-### V2-S02-R5 · WELL PROBLEM · Cabinet libéral (Reel, ~40 s) — secteur à valider
+### V2-S02-R5 · WELL PROBLEM · Cabinet libéral (Reel, ~40 s)
 **Voix off** : « Un prospect cherche un avocat en droit du travail, ou un expert-comptable qui connaît son métier. Il arrive sur ton site. Page d'accueil : « Cabinet », une photo de bureau, et un texte de présentation. Mais ce que tu fais exactement ? Rien ne le dit. Il repart chez un confrère dont le site, lui, l'annonce clairement. Le problème : tes domaines d'intervention sont dans ta tête, pas sur ton site. Trois réflexes. Un : une page par domaine d'intervention. Deux : sur chaque page, les situations que tu traites, avec les mots de tes clients. Trois : un bouton de prise de contact sur chaque page. Chez WELLWISH, on t'aide à créer un site qui dit clairement ce que tu fais. Envoie-nous ton site, on te fait un retour. »
 **Instagram** : On ne sait pas ce que fait ton cabinet ? ⚖️ Une page par domaine d'intervention, les situations traitées avec les mots de tes clients, un bouton de contact sur chaque page. 💬 Envoie-nous ton site, on te fait un retour. WELLWISH t'aide à créer un site qui dit clairement ce que tu fais · lien en bio. #avocat #expertcomptable #professionliberale #siteinternet #WELLWISH
 **Facebook** : même texte, « lien en bio » → « wellwish.fr ».
