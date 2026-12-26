@@ -332,7 +332,11 @@
         "altText": "WELLWISH t'aide à créer un site qui donne envie de te contacter"
       }
     ],
-    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 27/12 22 h"
+    "statut": "programmé sur Buffer le 26/12",
+    "buffer": {
+      "instagram": "6b2f7a001190b2fe84f13c27",
+      "facebook": "6b2f7a01b240e18b87da1486"
+    }
   },
   {
     "n": 14,
@@ -347,6 +351,10 @@
         "thumbnailOffset": 40182
       }
     ],
-    "statut": "validé par Filipe le 18/12 — à programmer par le rappel du 27/12 22 h"
+    "statut": "programmé sur Buffer le 26/12",
+    "buffer": {
+      "instagram": "6b2f7a016a8dfd2bf7219794",
+      "facebook": "6b2f7a012b0a8710742b7d10"
+    }
   }
 ]
