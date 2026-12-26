@@ -10,7 +10,7 @@ const FPS = 25, M = mod.meta;
 fs.mkdirSync(`${dir}/out`, { recursive: true });
 const file = `${dir}/reels/_${id}.html`; fs.writeFileSync(file, mod.html());
 const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
-const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
+const p = await b.newPage({ viewport: { width: M.size?.[0] || 1080, height: M.size?.[1] || 1920 } });
 await p.goto('file://' + file); await p.evaluate(() => document.fonts.ready);
 const seek = t => p.evaluate(x => document.getAnimations().forEach(a => { a.pause(); a.currentTime = x; }), t * 1000);
 if (stills) {
