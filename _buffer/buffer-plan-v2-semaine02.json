@@ -9,14 +9,18 @@
     ],
     "ig": "Le test de visibilité en 30 secondes 🔍 Tape le nom de ton entreprise sur Google : fiche visible ? horaires à jour ? site lisible sur mobile ? 📲 Fais le test maintenant. WELLWISH t'aide à être trouvé · lien en bio. #visibilite #google #entrepreneur #WELLWISH",
     "fb": "Le test de visibilité en 30 secondes 🔍 Tape le nom de ton entreprise sur Google : fiche visible ? horaires à jour ? site lisible sur mobile ? 📲 Fais le test maintenant. WELLWISH t'aide à être trouvé · wellwish.fr. #visibilite #google #entrepreneur #WELLWISH",
-    "status": "validé par Filipe le 26/12 — programmation par lots (27/12, 29/12, 31/12, 02/01 à 22 h)",
+    "status": "programmé sur Buffer le 27/12",
     "type": "reel",
     "assets": [
       {
         "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/motion-posts/V2-S02-M1/V2-S02-M1_1080x1920.mp4",
         "thumbnailOffset": 14542
       }
-    ]
+    ],
+    "buffer": {
+      "instagram": "6b317cbd65381f754b5e439e",
+      "facebook": "6b317cbd7b4f623d929b3997"
+    }
   },
   {
     "n": 2,
@@ -28,14 +32,18 @@
     ],
     "ig": "Ton site d'agence cache tes biens ? 🏠 Recherche dès le premier écran, filtres simples (type, budget, secteur) qui restent en mémoire, bouton « demander une visite » sur chaque fiche. 💬 Envoie-nous le lien de ton site en message, on te dit ce qui bloque. WELLWISH t'aide à créer un site où tes biens se trouvent tout seuls · lien en bio. #immobilier #agenceimmobiliere #siteinternet #WELLWISH",
     "fb": "Ton site d'agence cache tes biens ? 🏠 Recherche dès le premier écran, filtres simples (type, budget, secteur) qui restent en mémoire, bouton « demander une visite » sur chaque fiche. 💬 Envoie-nous le lien de ton site en message, on te dit ce qui bloque. WELLWISH t'aide à créer un site où tes biens se trouvent tout seuls · wellwish.fr. #immobilier #agenceimmobiliere #siteinternet #WELLWISH",
-    "status": "validé par Filipe le 26/12 — programmation par lots (27/12, 29/12, 31/12, 02/01 à 22 h)",
+    "status": "programmé sur Buffer le 27/12",
     "type": "reel",
     "assets": [
       {
         "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/reels/V2-S02-R1/V2-S02-R1_1080x1920.mp4",
         "thumbnailOffset": 38158
       }
-    ]
+    ],
+    "buffer": {
+      "instagram": "6b317cbe65381f754b5e43c6",
+      "facebook": "6b317cbe4276e63d63b38937"
+    }
   },
   {
     "n": 3,
@@ -47,7 +55,7 @@
     ],
     "ig": "4 signes que ton entreprise a dépassé ses outils 🧰 Combien en coches-tu ? Glisse 👉 💬 Dis-nous ton score en commentaire. WELLWISH t'aide à choisir et connecter les bons outils · lien en bio. #entreprise #organisation #outils #WELLWISH",
     "fb": "4 signes que ton entreprise a dépassé ses outils 🧰 Combien en coches-tu ? Glisse 👉 💬 Dis-nous ton score en commentaire. WELLWISH t'aide à choisir et connecter les bons outils · wellwish.fr. #entreprise #organisation #outils #WELLWISH",
-    "status": "validé par Filipe le 26/12 — programmation par lots (27/12, 29/12, 31/12, 02/01 à 22 h)",
+    "status": "programmé sur Buffer le 27/12",
     "type": "post",
     "assets": [
       {
@@ -78,7 +86,11 @@
         "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/carousels/V2-S02-C1/V2-S02-C1_07.png",
         "altText": "WELLWISH t'aide à choisir et connecter les bons outils"
       }
-    ]
+    ],
+    "buffer": {
+      "instagram": "6b317cbf463a1e36788ebf6e",
+      "facebook": "6b317cbfff2c8162da8c4a9f"
+    }
   },
   {
     "n": 4,
@@ -90,14 +102,18 @@
     ],
     "ig": "Réserver chez toi, c'est combien d'étapes ? 💅 Chaque étape en trop fait fuir une cliente. Le bon parcours : le soin, le créneau, le nom et le numéro, c'est tout. Pas de compte obligatoire, confirmation immédiate. 💬 Compte tes étapes et écris-nous. WELLWISH t'aide à mettre en place une réservation en ligne simple · lien en bio. #institutdebeaute #estheticienne #reservationenligne #WELLWISH",
     "fb": "Réserver chez toi, c'est combien d'étapes ? 💅 Chaque étape en trop fait fuir une cliente. Le bon parcours : le soin, le créneau, le nom et le numéro, c'est tout. Pas de compte obligatoire, confirmation immédiate. 💬 Compte tes étapes et écris-nous. WELLWISH t'aide à mettre en place une réservation en ligne simple · wellwish.fr. #institutdebeaute #estheticienne #reservationenligne #WELLWISH",
-    "status": "validé par Filipe le 26/12 — programmation par lots (27/12, 29/12, 31/12, 02/01 à 22 h)",
+    "status": "programmé sur Buffer le 27/12",
     "type": "reel",
     "assets": [
       {
         "url": "https://raw.githubusercontent.com/Taat-saas/WELLWISH_Social-Media_Campagne-01/main/content-v2/reels/V2-S02-R2/V2-S02-R2_1080x1920.mp4",
         "thumbnailOffset": 36222
       }
-    ]
+    ],
+    "buffer": {
+      "instagram": "6b317cbf7b4f623d929b3c48",
+      "facebook": "6b317cc07b4f623d929b3c4f"
+    }
   },
   {
     "n": 5,
