@@ -7,4 +7,4 @@ export const { meta, html } = build({ id: 'MET-COACH', name: 'Julie', biz: 'Juli
   query: 'coach sportif près de moi', comps: [['FitStudio Urban', 'Coach sportif'], ['Coach Energy', 'Coach sportif'], ['Move & Go', 'Salle de sport']], probSub: 'Tes futurs clients<br>ne te trouvent pas.',
   supports: [['Julie Move', 'Carte de visite', 'visite'], ['Flyer', 'Première séance découverte', 'flyer'], ['Tenue à ton image', 'Ton logo, partout', 'tenue']],
   siteA: ['site', 2], items: ['Coaching perso', 'Small group', 'Bilan forme'], itemsA: ['séances', 2], resA: ['réservation', 1], steps: ['1 · Séance', '2 · Créneau', '3 · Nom'],
-  gCat: 'Coach sportif', res3: ['Réservation en ligne, même en séance', 'réservent'] });
+  gCat: 'Coach sportif', waMsg: 'Hello ! Une séance découverte mardi ? 💪', res3: ['Réservation en ligne, même en séance', 'réservent'] });

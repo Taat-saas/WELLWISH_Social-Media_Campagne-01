@@ -7,4 +7,4 @@ export const { meta, html } = build({ id: 'MET-RESTO', name: 'Marco', biz: 'Casa
   query: 'restaurant italien près de moi', comps: [['Trattoria del Ponte', 'Restaurant italien'], ['Pizzeria Nova', 'Pizzeria'], ['Osteria Bella', 'Restaurant italien']], probSub: 'Tes futurs clients<br>ne te trouvent pas.',
   supports: [['Menu', 'Antipasti · Pizze · Dolci', 'menu'], ['Casa Marco', 'Carte de visite', 'visite'], ['Affiche devanture', 'Réservez en ligne', 'affiche']],
   siteA: ['site', 1], items: ['Antipasti', 'Pizze', 'Dolci'], itemsA: ['carte', 3], resA: ['réservation', 1], steps: ['1 · Date', '2 · Couverts', '3 · Nom'],
-  gCat: 'Restaurant italien', res3: ['Réservation en ligne, même en plein service', 'réservent'] });
+  gCat: 'Restaurant italien', waMsg: 'Bonsoir ! Une table pour 4 ce soir, c\'est possible ? 🍝', res3: ['Réservation en ligne, même en plein service', 'réservent'] });

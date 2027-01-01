@@ -7,7 +7,7 @@ Voix : Léa (ElevenLabs). Durée : 51 s. Couverture : dernière image (thumbnail
 Institut de beauté : voici ce qu'on te proposerait 💅
 
 Le vrai problème, ce n'est pas ton savoir-faire. C'est ta visibilité.
-Identité, supports, site avec réservation en ligne, fiche Google, contenus chaque semaine : on accompagne chaque métier, de A à Z.
+Identité, supports, site avec réservation en ligne relié à WhatsApp, fiche Google, contenus chaque semaine : on accompagne chaque métier, de A à Z.
 
 👉 Dis-nous ton métier en commentaire, on te prépare le prochain épisode.
 *Exemple illustratif — personnage et entreprise fictifs.*
