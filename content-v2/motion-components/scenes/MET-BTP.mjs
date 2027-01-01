@@ -1,0 +1,10 @@
+// MET-BTP · Série « Métiers » · Artisan du BTP (exemple illustratif : Karim et Karim Rénovation sont fictifs)
+import { build } from './_met.mjs';
+export const { meta, html } = build({ id: 'MET-BTP', name: 'Karim', biz: 'Karim Rénovation', sector: 'Artisans du BTP', img: '_karim.png',
+  hook: 'Artisan du BTP : voici ce qu\'on te proposerait 🛠️', url: 'karim-renovation.fr', heroKick: 'Votre artisan', heroTitle: 'KARIM<br>RÉNOVATION', siteBtn: 'Demander un devis', siteBtnShort: 'Demander un devis',
+  pal: ['#1F3A5F', '#2F5D8A', '#F28C28', '#F4F1EA'], mono: 'K', logoWord: 'Rénovation',
+  rows: [['🗣️', 'Des chantiers par bouche-à-oreille', 'bouche-à-oreille'], ['📞', 'Devis au téléphone, en plein travail', 'devis'], ['📷', 'Tes réalisations cachées dans ton téléphone', 'réalisations']],
+  query: 'artisan rénovation près de moi', comps: [['Rénov Habitat Pro', 'Entreprise de rénovation'], ['Atelier Bâti Plus', 'Entreprise générale'], ['Maison & Travaux', 'Entreprise de rénovation']], probSub: 'Tes futurs clients<br>ne te trouvent pas.',
+  supports: [['Karim Rénovation', 'Carte de visite', 'visite'], ['Flocage utilitaire', 'Ton véhicule devient ta pub', 'flocage'], ['Panneau de chantier', 'Devis en ligne', 'panneau']],
+  siteA: ['site', 1], items: ['Salle de bain', 'Cuisine', 'Peinture'], itemsA: ['réalisations', 2], resA: ['devis', 2], steps: ['1 · Projet', '2 · Photos', '3 · Contact'],
+  gCat: 'Entreprise de rénovation', res3: ['Demandes de devis en ligne, même sur chantier', 'contactent'] });
