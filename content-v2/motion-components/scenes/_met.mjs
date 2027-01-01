@@ -5,11 +5,11 @@ const S = SERIES.LAB, W = words(C.id), T = (p, n) => at(W, p, n);
 const CT = T('Chez', 2), END = W[W.length - 1].end;
 const meta = { id: C.id, voice: `voice/${C.id}.mp3`, total: +(END + 1.6).toFixed(2), music: '../mus/brand.mp3', musicOff: 30, cover: 1.0,
   sfx: [['whoosh', .05, .4], ['whoosh', T('Aujourd\'hui') - .15, .35], ...C.rows.map(r => [r[4] ? 'sigh' : 'tick', T(r[2], r[3] || 1), .35]), ['clicks', T('cherche'), .4], ['clicks', T('cherche') + .6, .35], ['sigh', T('Google') + .25, .45],
-    ['whoosh', T('vrai') - .15, .4], ['sigh', T('visibilité'), .45], ['whoosh', T('Alors') - .15, .35], ['button', T('logo'), .4], ['button', T('couleurs'), .4], ['button', T('typographie'), .4], ['whoosh', T('Ensuite') - .15, .35],
+    ['whoosh', T('vrai') - .15, .4], ['sigh', T(...(C.probA || ['visibilité'])), .45], ['whoosh', T('Alors') - .15, .35], ['button', T('logo'), .4], ['button', T('couleurs'), .4], ['button', T('typographie'), .4], ['whoosh', T('Ensuite') - .15, .35],
     ...C.supports.map(x => ['clicks', T(x[2], x[3] || 1), .35]), ['whoosh', T('Puis') - .15, .35], ['button', T(...C.resA), .4], ['button', T('WhatsApp'), .4], ['notif', T("t'écrivent"), .45],
     ['whoosh', T('fiche') - .2, .35], ['notif', T('avis'), .4], ['whoosh', T('contenus') - .3, .35], ['whoosh', T('résultat') - .3, .35], ['success', T('cohérente'), .5], ['notif', T(C.res3[1]), .45],
     ['whoosh', CT - .2, .45], ['button', CT + 1.4, .5], ['notif', T('Dis-nous'), .55]] };
-const caps = captions(autoCaps(W, { until: CT, hl: ['ta visibilité.', 'une image cohérente partout,'] }));
+const caps = captions(autoCaps(W, { until: CT, hl: C.hl || ['ta visibilité.', 'une image cohérente partout,'] }));
 const ROSE = C.pal[2], PLUM = C.pal[0], CREAM = C.pal[3], MID = C.pal[1];
 // ---- décor : écran d'ordinateur avec le « futur site » de l'institut + téléphone au premier plan
 const laptop = `<div style="position:absolute;left:50px;right:50px;top:430px;height:620px;border-radius:26px 26px 0 0;background:#0B0E24;border:3px solid #3A4170;padding:16px;${anim(a('fadeIn', 0, .4))}">
@@ -41,7 +41,7 @@ const S2g = slide(T('Et'), T('vrai') - .15, `<div style="text-align:center;margi
   <div style="margin-top:16px;padding:14px;border-radius:16px;background:#FFF1EF;border:2px dashed ${RED};text-align:center;font:800 20px Geist;color:${RED};${anim(a('popIn', T('Google') + .25, .4, 'pop'))}">✗ ${C.biz} : introuvable</div>
   <p style="margin-top:10px;text-align:center;font:600 12px GeistMono;color:#A0A4B8">EXEMPLE ILLUSTRATIF</p>`);
 const S2b = slide(T('vrai') - .15, T('Alors'), `<div style="text-align:center;margin-top:120px"><div style="font-size:110px;${anim(a('popIn', T('vrai'), .4, 'pop'))}">🔍</div><p style="font:600 18px GeistMono;letter-spacing:.14em;color:#8A8FA8;margin-top:30px">LE VRAI PROBLÈME</p>
-  <h3 style="font:800 58px/1.05 Bricolage;color:${RED};margin-top:12px;${anim(a('popIn', T('visibilité'), .4, 'pop'))}">Ta visibilité</h3><p style="font:600 21px/1.35 Geist;color:#585C78;margin-top:20px;${anim(a('fadeUp', T('visibilité') + .3, .35))}">${C.probSub}</p></div>`);
+  <h3 style="font:800 ${(C.probTitle || "").length > 16 ? 42 : 58}px/1.08 Bricolage;color:${RED};margin-top:12px;${anim(a('popIn', T(...(C.probA || ['visibilité'])), .4, 'pop'))}">${C.probTitle || 'Ta visibilité'}</h3><p style="font:600 21px/1.35 Geist;color:#585C78;margin-top:20px;${anim(a('fadeUp', T(...(C.probA || ['visibilité'])) + .3, .35))}">${C.probSub}</p></div>`);
 const S3 = slide(T('Alors'), T('Ensuite'), h('CE QU\'ON TE PROPOSE · 1', 'Ton identité', T('Alors')) +
   `<div style="margin-top:28px;display:grid;place-items:center;height:170px;border-radius:20px;background:${CREAM};${anim(a('popIn', Math.min(T('logo'), T('Alors') + .5), .4, 'pop'))}"><div style="display:flex;align-items:center;gap:14px"><span style="width:76px;height:76px;border-radius:50%;background:${PLUM};display:grid;place-items:center;font:italic 700 42px Georgia,serif;color:${CREAM}">${C.mono}</span><span style="font:italic 600 38px Georgia,serif;color:${PLUM}">${C.logoWord}</span></div></div>
   <div style="display:flex;justify-content:center;gap:16px;margin-top:26px">${[PLUM, MID, ROSE, CREAM].map((c, i) => sw(c, T('couleurs') + i * .08)).join('')}</div>
@@ -61,7 +61,7 @@ const S5 = slide(T('Puis'), T('fiche') - .2, h('CE QU\'ON TE PROPOSE · 3', 'Ton
 const S6 = slide(T('fiche') - .2, T('contenus') - .3, h('CE QU\'ON TE PROPOSE · 4', 'Ta fiche Google', T('fiche') - .3) +
   `<div style="margin-top:24px;border-radius:18px;border:2px solid #E3E6EE;padding:18px;${anim(a('popIn', T('fiche') + .1, .35, 'pop'))}"><b style="font:800 26px Bricolage;color:#12152B">${C.biz}</b><p style="font:600 16px Geist;color:#585C78;margin-top:4px">${C.gCat}</p>
   <div style="margin-top:16px;display:flex;gap:10px">${['Appeler', 'Itinéraire', 'Site'].map(x => `<span style="padding:8px 12px;border-radius:999px;border:2px solid #315CFF;color:#315CFF;font:700 14px Geist">${x}</span>`).join('')}</div>
-  <p style="margin-top:16px;font:700 18px Geist;color:#12B76A;${anim(a('fadeUp', T('horaires'), .3))}">🕘 Horaires à jour</p><p style="margin-top:10px;font:700 18px Geist;color:#12152B;${anim(a('fadeUp', T('avis'), .3))}">💬 Tes avis, avec une réponse à chacun</p></div>`);
+  <p style="margin-top:16px;font:700 18px Geist;color:#12B76A;${anim(a('fadeUp', T('horaires', C.horN || 1), .3))}">🕘 Horaires à jour</p><p style="margin-top:10px;font:700 18px Geist;color:#12152B;${anim(a('fadeUp', T('avis'), .3))}">💬 Tes avis, avec une réponse à chacun</p></div>`);
 const tiles = Array.from({ length: 9 }, (_, i) => `<i style="aspect-ratio:1;border-radius:10px;background:${[PLUM, ROSE, CREAM, MID, CREAM, PLUM, ROSE, MID, CREAM][i]};${anim(a('popIn', T('contenus') + i * .06, .3, 'pop'))}"></i>`).join('');
 const S7 = slide(T('contenus') - .3, T('résultat') - .3, h('CE QU\'ON TE PROPOSE · 5', 'Tes contenus', T('contenus') - .2) + `<div style="margin-top:24px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px">${tiles}</div><p style="margin-top:20px;text-align:center;font:800 22px Geist;color:${PLUM};${anim(a('fadeUp', T('chaque'), .3))}">📅 Chaque semaine</p>`);
 const S8 = slide(T('résultat') - .3, CT - .25, h('LE RÉSULTAT', 'Une image cohérente, partout', T('résultat') - .2) +
