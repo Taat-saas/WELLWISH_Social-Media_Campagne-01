@@ -1,0 +1,14 @@
+{
+  "serie": "Métiers (proposition par métier, exemple illustratif)",
+  "valide": "DA validée par Filipe le 01/01/2027",
+  "canaux": { "instagram": "6b05881c8541f09ecb892e0e", "facebook": "6b05885c8541f09ecb893040" },
+  "items": [
+    { "id": "MET-BEAUTE", "date": "2027-01-07T18:00:00+01:00", "asset": "6b3807f972f9a1108d01edd2", "thumbnailOffset": 55553, "buffer": { "instagram": "6b38080f85d68a419c643e00", "facebook": "6b38081057624d7ef7efff69" } },
+    { "id": "MET-RESTO", "date": "2027-01-08T18:00:00+01:00", "asset": "6b3807fb8396a525d2adb4a5", "thumbnailOffset": 56107, "buffer": { "instagram": "6b3808107dc5efb2736b5699", "facebook": "6b3808107dc5efb2736b56a1" } },
+    { "id": "MET-BTP", "date": "2027-01-09T18:00:00+01:00", "thumbnailOffset": 58109, "buffer": null, "note": "à programmer quand une place se libère (limite 10/canal)",
+      "texte_ig": "Artisan du BTP : voici ce qu'on te proposerait 🛠️\n\nTes chantiers viennent du bouche-à-oreille, mais en ligne on ne te trouve pas.\nIdentité, flocage et panneau de chantier, site avec tes réalisations et la demande de devis en ligne, relié à WhatsApp, fiche Google, contenus chaque semaine : on accompagne chaque métier, de A à Z.\n\n💬 Dis-nous ton métier en commentaire, on prépare le prochain épisode.\nWELLWISH · lien en bio.\n\nExemple illustratif : personnage et entreprise fictifs.\n\n#artisan #renovation #batiment #visibilite #WELLWISH" },
+    { "id": "MET-COACH", "date": "2027-01-10T18:00:00+01:00", "thumbnailOffset": 56020, "buffer": null, "note": "à programmer quand une place se libère (limite 10/canal)",
+      "texte_ig": "Coach sportif : voici ce qu'on te proposerait 💪\n\nTes séances se réservent par messages, un par un, et Google ne te montre pas.\nIdentité, flyer et tenue à ton image, site avec tes séances et la réservation en ligne, relié à WhatsApp, fiche Google, contenus chaque semaine : on accompagne chaque métier, de A à Z.\n\n💬 Dis-nous ton métier en commentaire, on prépare le prochain épisode.\nWELLWISH · lien en bio.\n\nExemple illustratif : personnage et entreprise fictifs.\n\n#coachsportif #coaching #visibilite #siteinternet #WELLWISH" }
+  ],
+  "regles": "IG : 'lien en bio', isAiGenerated true ; FB : remplacer 'lien en bio' par 'wellwish.fr'. Assets via raw GitHub content-v2/reels/<ID>/<ID>_Reel_1080x1920.mp4."
+}
