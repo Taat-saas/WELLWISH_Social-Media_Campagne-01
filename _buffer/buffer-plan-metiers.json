@@ -40,7 +40,7 @@
       "thumbnailOffset": 56020,
       "buffer": null,
       "note": "à programmer quand une place se libère (limite 10/canal) · portrait de Julie remplacé (diversité) le 01/01",
-      "texte_ig": "Coach sportif : voici ce qu'on te proposerait 💪\n\nTes séances se réservent par messages, un par un, et Google ne te montre pas.\nIdentité, flyer et tenue à ton image, site avec tes séances et la réservation en ligne, relié à WhatsApp, fiche Google, contenus chaque semaine : on accompagne chaque métier, de A à Z.\n\n💬 Dis-nous ton métier en commentaire, on prépare le prochain épisode.\nWELLWISH · lien en bio.\n\nExemple illustratif : personnage et entreprise fictifs.\n\n#coachsportif #coaching #visibilite #siteinternet #WELLWISH"
+      "texte_ig": "Coaching sportif : voici ce qu'on te proposerait 💪\n\nTes séances se réservent par messages, un par un, et Google ne te montre pas.\nIdentité, flyer et tenue à ton image, site avec tes séances et la réservation en ligne, relié à WhatsApp, fiche Google, contenus chaque semaine : on accompagne chaque métier, de A à Z.\n\n💬 Dis-nous ton métier en commentaire, on prépare le prochain épisode.\nWELLWISH · lien en bio.\n\nExemple illustratif : personnage et entreprise fictifs.\n\n#coachsportif #coaching #visibilite #siteinternet #WELLWISH"
     },
     {
       "id": "MET-ECOM",
@@ -96,7 +96,7 @@
       "thumbnailOffset": 56107,
       "buffer": null,
       "note": "série 2 · à programmer quand une place se libère (limite 10/canal)",
-      "texte_ig": "Coiffeur : voici ce qu'on te proposerait ✂️\n\nTes clientes viennent par bouche-à-oreille, mais Google ne te montre pas.\nIdentité, supports, site avec réservation ou devis en ligne relié à WhatsApp, fiche Google, contenus chaque semaine : on accompagne chaque métier, de A à Z.\n\n💬 Dis-nous ton métier en commentaire, on prépare le prochain épisode.\nWELLWISH · lien en bio.\n\nExemple illustratif : personnage et entreprise fictifs.\n\n#coiffeur #salondecoiffure #visibilite #reservationenligne #WELLWISH"
+      "texte_ig": "Salon de coiffure : voici ce qu'on te proposerait ✂️\n\nTes clientes viennent par bouche-à-oreille, mais Google ne te montre pas.\nIdentité, supports, site avec réservation ou devis en ligne relié à WhatsApp, fiche Google, contenus chaque semaine : on accompagne chaque métier, de A à Z.\n\n💬 Dis-nous ton métier en commentaire, on prépare le prochain épisode.\nWELLWISH · lien en bio.\n\nExemple illustratif : personnage et entreprise fictifs.\n\n#coiffeur #salondecoiffure #visibilite #reservationenligne #WELLWISH"
     },
     {
       "id": "MET-BOULANGERIE",
@@ -160,7 +160,7 @@
       "thumbnailOffset": 57061,
       "buffer": null,
       "note": "série 2 · à programmer quand une place se libère (limite 10/canal)",
-      "texte_ig": "Électricien : voici ce qu'on te proposerait ⚡\n\nTes plus belles réalisations restent dans ton téléphone.\nIdentité, supports, site avec réservation ou devis en ligne relié à WhatsApp, fiche Google, contenus chaque semaine : on accompagne chaque métier, de A à Z.\n\n💬 Dis-nous ton métier en commentaire, on prépare le prochain épisode.\nWELLWISH · lien en bio.\n\nExemple illustratif : personnage et entreprise fictifs.\n\n#electricien #artisan #batiment #visibilite #WELLWISH"
+      "texte_ig": "Électricité : voici ce qu'on te proposerait ⚡\n\nTes plus belles réalisations restent dans ton téléphone.\nIdentité, supports, site avec réservation ou devis en ligne relié à WhatsApp, fiche Google, contenus chaque semaine : on accompagne chaque métier, de A à Z.\n\n💬 Dis-nous ton métier en commentaire, on prépare le prochain épisode.\nWELLWISH · lien en bio.\n\nExemple illustratif : personnage et entreprise fictifs.\n\n#electricien #artisan #batiment #visibilite #WELLWISH"
     },
     {
       "id": "MET-BARBIER",
@@ -172,5 +172,6 @@
     }
   ],
   "regles": "IG : 'lien en bio', isAiGenerated true ; FB : remplacer 'lien en bio' par 'wellwish.fr'. Assets via raw GitHub content-v2/reels/<ID>/<ID>_Reel_1080x1920.mp4.",
-  "sources": "Secteurs B2B : textes tirés de src/data/secteurs.ts (site wellwish.fr), cas d'usage = situations types."
+  "sources": "Secteurs B2B : textes tirés de src/data/secteurs.ts (site wellwish.fr), cas d'usage = situations types.",
+  "corrections_01_01": "Titres du site lisibles, premiers éléments sans écran vide, concurrents neutres (Concurrent 1-3), accroches neutres (Salon de coiffure, Électricité, Coaching sportif), offres fictives retirées des cartes fidélité/flyer, Transport levier 2 enrichi. WhatsApp = solution branchée sur le site/webapp (pas une offre)."
 }
