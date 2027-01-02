@@ -8,7 +8,7 @@
   "items": [
     {
       "id": "MET-BEAUTE",
-      "date": "2027-01-07T18:00:00+01:00",
+      "date": "2027-01-02T20:30:00+01:00",
       "asset": "6b38220028e81da6694ca95c",
       "thumbnailOffset": 55553,
       "buffer": {
@@ -18,7 +18,7 @@
     },
     {
       "id": "MET-RESTO",
-      "date": "2027-01-08T18:00:00+01:00",
+      "date": "2027-01-03T18:00:00+01:00",
       "asset": "6b38220128e81da6694ca961",
       "thumbnailOffset": 56107,
       "buffer": {
@@ -28,15 +28,19 @@
     },
     {
       "id": "MET-BTP",
-      "date": "2027-01-09T18:00:00+01:00",
+      "date": "2027-01-04T18:00:00+01:00",
       "thumbnailOffset": 58109,
-      "buffer": null,
-      "note": "à programmer quand une place se libère (limite 10/canal)",
-      "texte_ig": "Artisan du BTP : voici ce qu'on te proposerait 🛠️\n\nTes chantiers viennent du bouche-à-oreille, mais en ligne on ne te trouve pas.\nIdentité, flocage et panneau de chantier, site avec tes réalisations et la demande de devis en ligne, relié à WhatsApp, fiche Google, contenus chaque semaine : on accompagne chaque métier, de A à Z.\n\n💬 Dis-nous ton métier en commentaire, on prépare le prochain épisode.\nWELLWISH · lien en bio.\n\nExemple illustratif : personnage et entreprise fictifs.\n\n#artisan #renovation #batiment #visibilite #WELLWISH"
+      "buffer": {
+        "instagram": "6b38d6f057624d7ef7458cd3",
+        "facebook": "6b38d6f15491fab350aa512e"
+      },
+      "note": "programmé",
+      "texte_ig": "Artisan du BTP : voici ce qu'on te proposerait 🛠️\n\nTes chantiers viennent du bouche-à-oreille, mais en ligne on ne te trouve pas.\nIdentité, flocage et panneau de chantier, site avec tes réalisations et la demande de devis en ligne, relié à WhatsApp, fiche Google, contenus chaque semaine : on accompagne chaque métier, de A à Z.\n\n💬 Dis-nous ton métier en commentaire, on prépare le prochain épisode.\nWELLWISH · lien en bio.\n\nExemple illustratif : personnage et entreprise fictifs.\n\n#artisan #renovation #batiment #visibilite #WELLWISH",
+      "asset": "6b38d6e628e81da6694dba99"
     },
     {
       "id": "MET-COACH",
-      "date": "2027-01-10T18:00:00+01:00",
+      "date": "2027-01-05T18:00:00+01:00",
       "thumbnailOffset": 58430,
       "buffer": null,
       "note": "à programmer quand une place se libère (limite 10/canal) · portrait de Julie remplacé (diversité) le 01/01",
@@ -45,7 +49,7 @@
     },
     {
       "id": "MET-ECOM",
-      "date": "2027-01-11T18:00:00+01:00",
+      "date": "2027-01-06T18:00:00+01:00",
       "thumbnailOffset": 50598,
       "buffer": null,
       "note": "à programmer quand une place se libère (limite 10/canal)",
@@ -53,7 +57,7 @@
     },
     {
       "id": "MET-B2B",
-      "date": "2027-01-12T18:00:00+01:00",
+      "date": "2027-01-07T18:00:00+01:00",
       "thumbnailOffset": 53309,
       "buffer": null,
       "note": "à programmer quand une place se libère (limite 10/canal)",
@@ -61,7 +65,7 @@
     },
     {
       "id": "MET-IMMO",
-      "date": "2027-01-13T18:00:00+01:00",
+      "date": "2027-01-08T18:00:00+01:00",
       "thumbnailOffset": 44988,
       "buffer": null,
       "note": "à programmer quand une place se libère (limite 10/canal)",
@@ -69,7 +73,7 @@
     },
     {
       "id": "MET-TRANSPORT",
-      "date": "2027-01-14T18:00:00+01:00",
+      "date": "2027-01-09T18:00:00+01:00",
       "thumbnailOffset": 44988,
       "buffer": null,
       "note": "à programmer quand une place se libère (limite 10/canal)",
@@ -77,7 +81,7 @@
     },
     {
       "id": "MET-INDUS",
-      "date": "2027-01-15T18:00:00+01:00",
+      "date": "2027-01-10T18:00:00+01:00",
       "thumbnailOffset": 43793,
       "buffer": null,
       "note": "à programmer quand une place se libère (limite 10/canal)",
@@ -85,7 +89,7 @@
     },
     {
       "id": "MET-COWORK",
-      "date": "2027-01-16T18:00:00+01:00",
+      "date": "2027-01-11T18:00:00+01:00",
       "thumbnailOffset": 43953,
       "buffer": null,
       "note": "à programmer quand une place se libère (limite 10/canal)",
@@ -93,7 +97,7 @@
     },
     {
       "id": "MET-COIFFEUR",
-      "date": "2027-01-17T18:00:00+01:00",
+      "date": "2027-01-12T18:00:00+01:00",
       "thumbnailOffset": 56107,
       "buffer": null,
       "note": "série 2 · à programmer quand une place se libère (limite 10/canal)",
@@ -101,7 +105,7 @@
     },
     {
       "id": "MET-BOULANGERIE",
-      "date": "2027-01-18T18:00:00+01:00",
+      "date": "2027-01-13T18:00:00+01:00",
       "thumbnailOffset": 59625,
       "buffer": null,
       "note": "série 2 · à programmer quand une place se libère (limite 10/canal)",
@@ -110,7 +114,7 @@
     },
     {
       "id": "MET-GARAGE",
-      "date": "2027-01-19T18:00:00+01:00",
+      "date": "2027-01-14T18:00:00+01:00",
       "thumbnailOffset": 55720,
       "buffer": null,
       "note": "série 2 · à programmer quand une place se libère (limite 10/canal)",
@@ -118,7 +122,7 @@
     },
     {
       "id": "MET-PLOMBIER",
-      "date": "2027-01-20T18:00:00+01:00",
+      "date": "2027-01-15T18:00:00+01:00",
       "thumbnailOffset": 62756,
       "buffer": null,
       "note": "série 2 · à programmer quand une place se libère (limite 10/canal)",
@@ -127,7 +131,7 @@
     },
     {
       "id": "MET-FLEURISTE",
-      "date": "2027-01-21T18:00:00+01:00",
+      "date": "2027-01-16T18:00:00+01:00",
       "thumbnailOffset": 55553,
       "buffer": null,
       "note": "série 2 · à programmer quand une place se libère (limite 10/canal)",
@@ -135,7 +139,7 @@
     },
     {
       "id": "MET-PHOTOGRAPHE",
-      "date": "2027-01-22T18:00:00+01:00",
+      "date": "2027-01-17T18:00:00+01:00",
       "thumbnailOffset": 62120,
       "buffer": null,
       "note": "série 2 · à programmer quand une place se libère (limite 10/canal)",
@@ -144,7 +148,7 @@
     },
     {
       "id": "MET-TRAITEUR",
-      "date": "2027-01-23T18:00:00+01:00",
+      "date": "2027-01-18T18:00:00+01:00",
       "thumbnailOffset": 55077,
       "buffer": null,
       "note": "série 2 · à programmer quand une place se libère (limite 10/canal)",
@@ -152,7 +156,7 @@
     },
     {
       "id": "MET-AUTOECOLE",
-      "date": "2027-01-24T18:00:00+01:00",
+      "date": "2027-01-19T18:00:00+01:00",
       "thumbnailOffset": 61553,
       "buffer": null,
       "note": "série 2 · à programmer quand une place se libère (limite 10/canal)",
@@ -161,7 +165,7 @@
     },
     {
       "id": "MET-ELECTRICIEN",
-      "date": "2027-01-25T18:00:00+01:00",
+      "date": "2027-01-20T18:00:00+01:00",
       "thumbnailOffset": 60198,
       "buffer": null,
       "note": "série 2 · à programmer quand une place se libère (limite 10/canal)",
@@ -170,7 +174,7 @@
     },
     {
       "id": "MET-BARBIER",
-      "date": "2027-01-26T18:00:00+01:00",
+      "date": "2027-01-21T18:00:00+01:00",
       "thumbnailOffset": 59793,
       "buffer": null,
       "note": "série 2 · à programmer quand une place se libère (limite 10/canal)",
@@ -180,5 +184,26 @@
   ],
   "regles": "IG : 'lien en bio', isAiGenerated true ; FB : remplacer 'lien en bio' par 'wellwish.fr'. Assets via raw GitHub content-v2/reels/<ID>/<ID>_Reel_1080x1920.mp4.",
   "sources": "Secteurs B2B : textes tirés de src/data/secteurs.ts (site wellwish.fr), cas d'usage = situations types.",
-  "corrections_01_01": "Titres du site lisibles, premiers éléments sans écran vide, concurrents neutres (Concurrent 1-3), accroches neutres (Salon de coiffure, Électricité, Coaching sportif), offres fictives retirées des cartes fidélité/flyer, Transport levier 2 enrichi. WhatsApp = solution branchée sur le site/webapp (pas une offre)."
+  "corrections_01_01": "Titres du site lisibles, premiers éléments sans écran vide, concurrents neutres (Concurrent 1-3), accroches neutres (Salon de coiffure, Électricité, Coaching sportif), offres fictives retirées des cartes fidélité/flyer, Transport levier 2 enrichi. WhatsApp = solution branchée sur le site/webapp (pas une offre).",
+  "calendrier_02_01": {
+    "regle": "Mix existant + Métiers dès le 02/01. Métiers chaque soir 18 h (20 h 30 le 02/01). Matin/midi : contenus V2 existants. Limite Buffer 10/canal : ajouter chaque soir à 22 h ce qui rentre, dans l'ordre.",
+    "deplacements_faits": {
+      "Beauté": "02/01 20h30",
+      "Restaurant": "03/01 18h",
+      "Livraison": "03/01 14h",
+      "Cabinet": "04/01 8h30",
+      "Nom-adresse-tél": "05/01 8h30",
+      "Copier-coller": "05/01 12h30",
+      "BTP (ajout)": "04/01 18h"
+    },
+    "a_ajouter_dans_l_ordre": [
+      "MET-COACH 05/01 18h",
+      "V2-S02 item 13 M4 06/01 8h30 (buffer-plan-v2-semaine02.json)",
+      "V2-S02 item 14 PROD-INZO 06/01 12h30 (buffer-plan-v2-semaine02.json)",
+      "MET-ECOM 06/01 18h",
+      "MET-B2B 07/01 18h",
+      "… puis un Métier par jour à 18 h jusqu'au 21/01 (MET-BARBIER)"
+    ],
+    "matin_midi_a_partir_du_07_01": "en attente du choix de Filipe (Bénéfices en pause / recyclage décembre / mix)"
+  }
 }
