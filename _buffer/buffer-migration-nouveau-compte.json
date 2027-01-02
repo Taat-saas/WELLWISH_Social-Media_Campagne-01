@@ -1,0 +1,61 @@
+{
+  "note": "Migration vers le nouveau compte Buffer (filipe@businesslead.app, org WELLWISH 6af0a37f48ec9c0f4cbfc6b1) le 02/01/2027. Canal Instagram wellwish.digital 6b38dfaaff36e1dda2869193. Forfait payant : plus de limite à 10. Pas de Facebook connecté. L'ancien compte (org 6b0587bb7566185b0b8cc723) n'est plus accessible par le connecteur.",
+  "canaux": {
+    "instagram_wellwish": "6b38dfaaff36e1dda2869193",
+    "linkedin_wellwish": "6b38e037ff36e1dda28697dc",
+    "instagram_filipe_business_leead": "6af0a3bd62b70b94b0c08f81",
+    "linkedin_businesswin": "6af0a41262b70b94b0c092c3"
+  },
+  "migres": [
+    {
+      "id": "PROD-TRACKNPROFIT",
+      "dueAt": "2027-01-02T18:00:00+01:00",
+      "buffer_instagram": "6b38e44485d68a419cc136f8"
+    },
+    {
+      "id": "MET-BEAUTE",
+      "dueAt": "2027-01-02T20:30:00+01:00",
+      "buffer_instagram": "6b38e4455491fab350b087c3"
+    },
+    {
+      "id": "V2-S02-C2",
+      "dueAt": "2027-01-03T10:00:00+01:00",
+      "buffer_instagram": "6b38e4454ded4d9c917dccdb"
+    },
+    {
+      "id": "V2-S02-R4",
+      "dueAt": "2027-01-03T14:00:00+01:00",
+      "buffer_instagram": "6b38e4455871fb99d5f6c3aa"
+    },
+    {
+      "id": "MET-RESTO",
+      "dueAt": "2027-01-03T18:00:00+01:00",
+      "buffer_instagram": "6b38e4465871fb99d5f6c4c5"
+    },
+    {
+      "id": "V2-S02-R5",
+      "dueAt": "2027-01-04T08:30:00+01:00",
+      "buffer_instagram": "6b38e4465871fb99d5f6c4c6"
+    },
+    {
+      "id": "V2-S02-M3",
+      "dueAt": "2027-01-04T12:30:00+01:00",
+      "buffer_instagram": "6b38e4465491fab350b087c6"
+    },
+    {
+      "id": "MET-BTP",
+      "dueAt": "2027-01-04T18:00:00+01:00",
+      "buffer_instagram": "6b38e44785d68a419cc1376a"
+    },
+    {
+      "id": "V2-S02-C3",
+      "dueAt": "2027-01-05T08:30:00+01:00",
+      "buffer_instagram": "6b38e4476f411e80c706a4d3"
+    },
+    {
+      "id": "V2-S02-R6",
+      "dueAt": "2027-01-05T12:30:00+01:00",
+      "buffer_instagram": "6b38e447392b2fb2d33f8dc1"
+    }
+  ]
+}
